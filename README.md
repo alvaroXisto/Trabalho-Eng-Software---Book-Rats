@@ -4,7 +4,7 @@
 
 | Campo | Informação |
 |---|---|
-| Nome do projeto | `Book Rats` |
+| Nome do projeto | `BookRats` |
 | Problema escolhido | `Aplicativo de Incentivo a Leitura` |
 | Turma/semestre | Engenharia de Software — 2026/2 |
 | Professor | Prof. Johnatan Oliveira |
@@ -19,3 +19,16 @@
 | `Álvaro de Souza XIsto` | `@alvaroXisto` | `Requistos` | `[PREENCHER]` |
 | `Eduardo Cintra Costa` | `@duds-gif` | `Front End` | `[PREENCHER]` |
 | `Reginaldo Oliveira Fernandes` | `@usuario` | `[PREENCHER]` | `[PREENCHER]` |
+
+## 2. Resumo da solução
+
+**Problema:** `Como a leitura é um hábito não difundido e incentivado, a aplicação BookRats tem o objetivo de unir amigos e pessoas em geral que gostam e querem desenvolver o hábito de leitura a compartilharem suas leituras, o quanto leram, quais suas metas e pontos interessantes do que está sendo lido.`
+
+**Solução proposta:** `Uma aplicação em que os usuários, organizados em grupos fechados, fazem postagens, que incluem foto, descrição, livro que está sendo lido, o quanto foi lido (número de páginas, porcentagem no Kindle) e comentários. Cada post será contabilizado. A pessoa com mais check-ins na semana, mês e ano será anunciada a vencedora de cada período.`
+
+**Público principal:** `Pessoas de diversas faixas etárias que querem desenvolver seu hábito de leitura`
+
+**Funcionalidades prioritárias:**
+- `Compartilhar postagens`
+- `Responder a postagens de outros usuários`
+- `Sistema de recompensa`
