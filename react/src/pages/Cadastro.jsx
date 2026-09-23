@@ -1,0 +1,196 @@
+import { useState } from 'react'
+import { useNavigate } from 'react-router-dom'
+import FormField from '../components/FormField.jsx'
+import { cadastrarUsuario } from '../services/authService.js'
+
+const SPECIAL_CHAR_REGEX = /[!@#$%^&*(),.?":{}|<>_\-+=[\]/\\;'`~]/
+const EMAIL_REGEX = /^[^\s@]+@[^\s@]+\.[^\s@]+$/
+
+const INITIAL_FORM = {
+  email: '',
+  nome: '',
+  sobrenome: '',
+  senha: '',
+  confirmarSenha: '',
+}
+
+function validate(form) {
+  const errors = {}
+
+  if (!form.email.trim()) {
+    errors.email = 'Informe seu e-mail.'
+  } else if (!EMAIL_REGEX.test(form.email)) {
+    errors.email = 'Informe um e-mail válido.'
+  }
+
+  if (!form.nome.trim()) {
+    errors.nome = 'Informe seu nome.'
+  } else if (form.nome.length > 50) {
+    errors.nome = 'O nome deve ter no máximo 50 caracteres.'
+  }
+
+  if (!form.sobrenome.trim()) {
+    errors.sobrenome = 'Informe seu sobrenome.'
+  } else if (form.sobrenome.length > 50) {
+    errors.sobrenome = 'O sobrenome deve ter no máximo 50 caracteres.'
+  }
+
+  if (!form.senha) {
+    errors.senha = 'Informe uma senha.'
+  } else if (!SPECIAL_CHAR_REGEX.test(form.senha)) {
+    errors.senha = 'A senha deve conter pelo menos um caractere especial.'
+  }
+
+  if (!form.confirmarSenha) {
+    errors.confirmarSenha = 'Confirme sua senha.'
+  } else if (form.confirmarSenha !== form.senha) {
+    errors.confirmarSenha = 'As senhas não coincidem.'
+  }
+
+  return errors
+}
+
+export default function Cadastro() {
+  const navigate = useNavigate()
+  const [form, setForm] = useState(INITIAL_FORM)
+  const [errors, setErrors] = useState({})
+  const [submitError, setSubmitError] = useState(null)
+  const [submitting, setSubmitting] = useState(false)
+  const [success, setSuccess] = useState(false)
+
+  function handleChange(event) {
+    const { name, value } = event.target
+    setForm((prev) => ({ ...prev, [name]: value }))
+  }
+
+  async function handleSubmit(event) {
+    event.preventDefault()
+
+    const validationErrors = validate(form)
+    setErrors(validationErrors)
+    setSubmitError(null)
+
+    if (Object.keys(validationErrors).length > 0) {
+      return
+    }
+
+    setSubmitting(true)
+    try {
+      await cadastrarUsuario(form)
+      setSuccess(true)
+    } catch (error) {
+      setSubmitError(
+        error?.code === 'EMAIL_JA_CADASTRADO'
+          ? error.message
+          : 'Não foi possível concluir o cadastro. Tente novamente.',
+      )
+    } finally {
+      setSubmitting(false)
+    }
+  }
+
+  if (success) {
+    return (
+      <section className="mx-auto flex min-h-svh max-w-md flex-col items-center justify-center gap-4 px-6 text-center">
+        <h1 className="text-2xl font-semibold text-gray-900 dark:text-gray-100">
+          Conta criada!
+        </h1>
+        <p className="text-gray-600 dark:text-gray-400">
+          Enviamos um e-mail de verificação para <strong>{form.email}</strong>.
+          Confirme o cadastro para acessar a plataforma.
+        </p>
+        <button
+          type="button"
+          onClick={() => navigate('/')}
+          className="rounded-md bg-violet-600 px-4 py-2 text-sm font-medium text-white hover:bg-violet-700"
+        >
+          Voltar
+        </button>
+      </section>
+    )
+  }
+
+  return (
+    <section className="mx-auto flex min-h-svh max-w-md flex-col justify-center gap-6 px-6 py-12">
+      <div>
+        <h1 className="text-2xl font-semibold text-gray-900 dark:text-gray-100">
+          Criar conta
+        </h1>
+        <p className="text-sm text-gray-600 dark:text-gray-400">
+          Cadastre-se para começar a acompanhar suas leituras no Book Rats.
+        </p>
+      </div>
+
+      <form className="flex flex-col gap-4" onSubmit={handleSubmit} noValidate>
+        <FormField
+          label="Nome"
+          name="nome"
+          value={form.nome}
+          onChange={handleChange}
+          error={errors.nome}
+          maxLength={50}
+          autoComplete="given-name"
+        />
+        <FormField
+          label="Sobrenome"
+          name="sobrenome"
+          value={form.sobrenome}
+          onChange={handleChange}
+          error={errors.sobrenome}
+          maxLength={50}
+          autoComplete="family-name"
+        />
+        <FormField
+          label="Email"
+          type="email"
+          name="email"
+          value={form.email}
+          onChange={handleChange}
+          error={errors.email}
+          autoComplete="email"
+        />
+        <FormField
+          label="Senha"
+          type="password"
+          name="senha"
+          value={form.senha}
+          onChange={handleChange}
+          error={errors.senha}
+          autoComplete="new-password"
+        />
+        <FormField
+          label="Confirmar Senha"
+          type="password"
+          name="confirmarSenha"
+          value={form.confirmarSenha}
+          onChange={handleChange}
+          error={errors.confirmarSenha}
+          autoComplete="new-password"
+        />
+
+        {submitError && (
+          <p role="alert" className="text-sm text-red-600 dark:text-red-400">
+            {submitError}
+          </p>
+        )}
+
+        <div className="flex items-center gap-3 pt-2">
+          <button
+            type="submit"
+            disabled={submitting}
+            className="rounded-md bg-violet-600 px-4 py-2 text-sm font-medium text-white hover:bg-violet-700 disabled:cursor-not-allowed disabled:opacity-60"
+          >
+            {submitting ? 'Criando conta...' : 'Criar nova conta'}
+          </button>
+          <button
+            type="button"
+            onClick={() => navigate('/')}
+            className="rounded-md px-4 py-2 text-sm font-medium text-gray-600 hover:text-gray-900 dark:text-gray-400 dark:hover:text-gray-100"
+          >
+            Voltar
+          </button>
+        </div>
+      </form>
+    </section>
+  )
+}
