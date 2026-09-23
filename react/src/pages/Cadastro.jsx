@@ -91,18 +91,16 @@ export default function Cadastro() {
 
   if (success) {
     return (
-      <section className="mx-auto flex min-h-svh max-w-md flex-col items-center justify-center gap-4 px-6 text-center">
-        <h1 className="text-2xl font-semibold text-gray-900 dark:text-gray-100">
-          Conta criada!
-        </h1>
-        <p className="text-gray-600 dark:text-gray-400">
+      <section className="flex min-h-svh flex-1 flex-col items-center justify-center gap-4 bg-cream-light px-6 text-center">
+        <h1 className="text-2xl font-semibold text-dark">Conta criada!</h1>
+        <p className="max-w-sm text-dark/70">
           Enviamos um e-mail de verificação para <strong>{form.email}</strong>.
           Confirme o cadastro para acessar a plataforma.
         </p>
         <button
           type="button"
           onClick={() => navigate('/')}
-          className="rounded-md bg-violet-600 px-4 py-2 text-sm font-medium text-white hover:bg-violet-700"
+          className="rounded-full bg-flame px-8 py-3 text-base font-semibold text-cream transition-colors hover:bg-orange"
         >
           Voltar
         </button>
@@ -111,86 +109,90 @@ export default function Cadastro() {
   }
 
   return (
-    <section className="mx-auto flex min-h-svh max-w-md flex-col justify-center gap-6 px-6 py-12">
-      <div>
-        <h1 className="text-2xl font-semibold text-gray-900 dark:text-gray-100">
-          Criar conta
-        </h1>
-        <p className="text-sm text-gray-600 dark:text-gray-400">
-          Cadastre-se para começar a acompanhar suas leituras no Book Rats.
-        </p>
-      </div>
-
-      <form className="flex flex-col gap-4" onSubmit={handleSubmit} noValidate>
-        <FormField
-          label="Nome"
-          name="nome"
-          value={form.nome}
-          onChange={handleChange}
-          error={errors.nome}
-          maxLength={50}
-          autoComplete="given-name"
-        />
-        <FormField
-          label="Sobrenome"
-          name="sobrenome"
-          value={form.sobrenome}
-          onChange={handleChange}
-          error={errors.sobrenome}
-          maxLength={50}
-          autoComplete="family-name"
-        />
-        <FormField
-          label="Email"
-          type="email"
-          name="email"
-          value={form.email}
-          onChange={handleChange}
-          error={errors.email}
-          autoComplete="email"
-        />
-        <FormField
-          label="Senha"
-          type="password"
-          name="senha"
-          value={form.senha}
-          onChange={handleChange}
-          error={errors.senha}
-          autoComplete="new-password"
-        />
-        <FormField
-          label="Confirmar Senha"
-          type="password"
-          name="confirmarSenha"
-          value={form.confirmarSenha}
-          onChange={handleChange}
-          error={errors.confirmarSenha}
-          autoComplete="new-password"
-        />
-
-        {submitError && (
-          <p role="alert" className="text-sm text-red-600 dark:text-red-400">
-            {submitError}
+    <section className="flex min-h-svh flex-1 flex-col items-center justify-center gap-6 bg-cream-light px-6 py-12">
+      <div className="flex w-full max-w-md flex-col gap-6 rounded-2xl bg-white p-8 shadow-sm">
+        <div className="flex flex-col gap-1">
+          <h1 className="text-2xl font-semibold text-dark">Criar conta</h1>
+          <p className="text-sm text-dark/70">
+            Cadastre-se para começar a acompanhar suas leituras no Book Rats.
           </p>
-        )}
-
-        <div className="flex items-center gap-3 pt-2">
-          <button
-            type="submit"
-            disabled={submitting}
-            className="rounded-md bg-violet-600 px-4 py-2 text-sm font-medium text-white hover:bg-violet-700 disabled:cursor-not-allowed disabled:opacity-60"
-          >
-            {submitting ? 'Criando conta...' : 'Criar nova conta'}
-          </button>
-          <button
-            type="button"
-            onClick={() => navigate('/')}
-            className="rounded-md px-4 py-2 text-sm font-medium text-gray-600 hover:text-gray-900 dark:text-gray-400 dark:hover:text-gray-100"
-          >
-            Voltar
-          </button>
         </div>
-      </form>
+
+        <form
+          className="flex flex-col gap-4"
+          onSubmit={handleSubmit}
+          noValidate
+        >
+          <FormField
+            label="Nome"
+            name="nome"
+            value={form.nome}
+            onChange={handleChange}
+            error={errors.nome}
+            maxLength={50}
+            autoComplete="given-name"
+          />
+          <FormField
+            label="Sobrenome"
+            name="sobrenome"
+            value={form.sobrenome}
+            onChange={handleChange}
+            error={errors.sobrenome}
+            maxLength={50}
+            autoComplete="family-name"
+          />
+          <FormField
+            label="Email"
+            type="email"
+            name="email"
+            value={form.email}
+            onChange={handleChange}
+            error={errors.email}
+            autoComplete="email"
+          />
+          <FormField
+            label="Senha"
+            type="password"
+            name="senha"
+            value={form.senha}
+            onChange={handleChange}
+            error={errors.senha}
+            autoComplete="new-password"
+          />
+          <FormField
+            label="Confirmar Senha"
+            type="password"
+            name="confirmarSenha"
+            value={form.confirmarSenha}
+            onChange={handleChange}
+            error={errors.confirmarSenha}
+            autoComplete="new-password"
+          />
+
+          {submitError && (
+            <p role="alert" className="text-sm font-medium text-flame">
+              {submitError}
+            </p>
+          )}
+
+          <div className="flex items-center gap-3 pt-2">
+            <button
+              type="submit"
+              disabled={submitting}
+              className="rounded-full bg-flame px-6 py-2.5 text-sm font-semibold text-cream transition-colors hover:bg-orange disabled:cursor-not-allowed disabled:opacity-60"
+            >
+              {submitting ? 'Criando conta...' : 'Criar nova conta'}
+            </button>
+            <button
+              type="button"
+              onClick={() => navigate('/')}
+              className="rounded-full px-4 py-2.5 text-sm font-medium text-dark/60 hover:text-dark"
+            >
+              Voltar
+            </button>
+          </div>
+        </form>
+      </div>
     </section>
   )
 }
