@@ -19,7 +19,7 @@
 | `Álvaro de Souza XIsto` | `@alvaroXisto` | `Requistos` | `[PREENCHER]` |
 | `Eduardo Cintra Costa` | `@duds-gif` | `Front End` | `[PREENCHER]` |
 | `Reginaldo Oliveira Fernandes` | `@Reginald2022` | `Back End` | `[PREENCHER]` |
-| `Maike` | `@oMaike` | `Back End` | `[PREENCHER]` |
+| `Maike Gabriel Rosa` | `@oMaike` | `Back End` | `[PREENCHER]` |
 
 ## 2. Resumo da solução
 
