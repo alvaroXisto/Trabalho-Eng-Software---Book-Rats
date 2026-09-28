@@ -1,5 +1,6 @@
 import { useState } from 'react'
-import { useNavigate } from 'react-router-dom'
+import { Link, useNavigate } from 'react-router-dom'
+import AuthLayout from '../components/AuthLayout.jsx'
 import FormField from '../components/FormField.jsx'
 import { cadastrarUsuario } from '../services/authService.js'
 
@@ -91,26 +92,28 @@ export default function Cadastro() {
 
   if (success) {
     return (
-      <section className="flex min-h-svh flex-1 flex-col items-center justify-center gap-4 bg-sage px-6 text-center">
-        <h1 className="text-2xl font-semibold text-charcoal">Conta criada!</h1>
-        <p className="max-w-sm text-charcoal/70">
-          Enviamos um e-mail de verificação para <strong>{form.email}</strong>.
-          Confirme o cadastro para acessar a plataforma.
-        </p>
-        <button
-          type="button"
-          onClick={() => navigate('/')}
-          className="rounded-full bg-steel px-8 py-3 text-base font-semibold text-white transition-colors hover:bg-charcoal"
-        >
-          Voltar
-        </button>
-      </section>
+      <AuthLayout>
+        <div className="flex flex-col items-center gap-4 text-center">
+          <h1 className="text-2xl font-semibold text-charcoal">Conta criada!</h1>
+          <p className="max-w-sm text-charcoal/70">
+            Enviamos um e-mail de verificação para <strong>{form.email}</strong>.
+            Confirme o cadastro para acessar a plataforma.
+          </p>
+          <button
+            type="button"
+            onClick={() => navigate('/')}
+            className="rounded-full bg-steel px-8 py-3 text-base font-semibold text-white transition-colors hover:bg-charcoal"
+          >
+            Voltar
+          </button>
+        </div>
+      </AuthLayout>
     )
   }
 
   return (
-    <section className="flex min-h-svh flex-1 flex-col items-center justify-center gap-6 bg-sage px-6 py-12">
-      <div className="flex w-full max-w-md flex-col gap-6 rounded-2xl bg-white p-8 shadow-sm">
+    <AuthLayout>
+      <div className="flex w-full max-w-md flex-col gap-4 rounded-2xl bg-white p-6 shadow-sm">
         <div className="flex flex-col gap-1">
           <h1 className="text-2xl font-semibold text-charcoal">Criar conta</h1>
           <p className="text-sm text-charcoal/70">
@@ -119,28 +122,30 @@ export default function Cadastro() {
         </div>
 
         <form
-          className="flex flex-col gap-4"
+          className="flex flex-col gap-3"
           onSubmit={handleSubmit}
           noValidate
         >
-          <FormField
-            label="Nome"
-            name="nome"
-            value={form.nome}
-            onChange={handleChange}
-            error={errors.nome}
-            maxLength={50}
-            autoComplete="given-name"
-          />
-          <FormField
-            label="Sobrenome"
-            name="sobrenome"
-            value={form.sobrenome}
-            onChange={handleChange}
-            error={errors.sobrenome}
-            maxLength={50}
-            autoComplete="family-name"
-          />
+          <div className="grid grid-cols-2 gap-3">
+            <FormField
+              label="Nome"
+              name="nome"
+              value={form.nome}
+              onChange={handleChange}
+              error={errors.nome}
+              maxLength={50}
+              autoComplete="given-name"
+            />
+            <FormField
+              label="Sobrenome"
+              name="sobrenome"
+              value={form.sobrenome}
+              onChange={handleChange}
+              error={errors.sobrenome}
+              maxLength={50}
+              autoComplete="family-name"
+            />
+          </div>
           <FormField
             label="Email"
             type="email"
@@ -150,24 +155,26 @@ export default function Cadastro() {
             error={errors.email}
             autoComplete="email"
           />
-          <FormField
-            label="Senha"
-            type="password"
-            name="senha"
-            value={form.senha}
-            onChange={handleChange}
-            error={errors.senha}
-            autoComplete="new-password"
-          />
-          <FormField
-            label="Confirmar Senha"
-            type="password"
-            name="confirmarSenha"
-            value={form.confirmarSenha}
-            onChange={handleChange}
-            error={errors.confirmarSenha}
-            autoComplete="new-password"
-          />
+          <div className="grid grid-cols-2 gap-3">
+            <FormField
+              label="Senha"
+              type="password"
+              name="senha"
+              value={form.senha}
+              onChange={handleChange}
+              error={errors.senha}
+              autoComplete="new-password"
+            />
+            <FormField
+              label="Confirmar Senha"
+              type="password"
+              name="confirmarSenha"
+              value={form.confirmarSenha}
+              onChange={handleChange}
+              error={errors.confirmarSenha}
+              autoComplete="new-password"
+            />
+          </div>
 
           {submitError && (
             <p role="alert" className="text-sm font-medium text-erro">
@@ -175,7 +182,7 @@ export default function Cadastro() {
             </p>
           )}
 
-          <div className="flex items-center gap-3 pt-2">
+          <div className="flex items-center gap-3 pt-1">
             <button
               type="submit"
               disabled={submitting}
@@ -192,7 +199,17 @@ export default function Cadastro() {
             </button>
           </div>
         </form>
+
+        <p className="text-sm text-charcoal/70">
+          Já possui uma conta?{' '}
+          <Link
+            to="/login"
+            className="font-semibold text-steel hover:text-charcoal"
+          >
+            Clique aqui para entrar
+          </Link>
+        </p>
       </div>
-    </section>
+    </AuthLayout>
   )
 }
