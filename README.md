@@ -8,7 +8,7 @@
 | Problema escolhido | `Aplicativo de Incentivo a Leitura` |
 | Turma/semestre | Engenharia de Software — 2026/2 |
 | Professor | Prof. Johnatan Oliveira |
-| Link do GitHub Project | `[COLAR LINK]` |
+| Link do GitHub Project | `https://github.com/users/alvaroXisto/projects/2/views/1` |
 | Link da aplicação publicada | `[COLAR LINK ]` |
 | Link do vídeo final | `[PREENCHER NA ENTREGA FINAL]` |
 
@@ -18,8 +18,9 @@
 |---|---|---|---|
 | `Álvaro de Souza XIsto` | `@alvaroXisto` | `Requistos` | `[PREENCHER]` |
 | `Eduardo Cintra Costa` | `@duds-gif` | `Front End` | `[PREENCHER]` |
-| `Reginaldo Oliveira Fernandes` | `@Reginald2022` | `Back End` | `[PREENCHER]` |
 | `Maike Gabriel Rosa` | `@oMaike` | `Back End` | `[PREENCHER]` |
+| `Reginaldo Oliveira Fernandes` | `@Reginald2022` | `Back End` | `Front end` |
+| `Alexandre de Castro Nunes Borges Filho` | `@aleks-ufla` | `Back End` | `Front end` |
 
 ## 2. Resumo da solução
 
