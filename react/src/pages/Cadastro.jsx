@@ -91,16 +91,16 @@ export default function Cadastro() {
 
   if (success) {
     return (
-      <section className="flex min-h-svh flex-1 flex-col items-center justify-center gap-4 bg-cream-light px-6 text-center">
-        <h1 className="text-2xl font-semibold text-dark">Conta criada!</h1>
-        <p className="max-w-sm text-dark/70">
+      <section className="flex min-h-svh flex-1 flex-col items-center justify-center gap-4 bg-sage px-6 text-center">
+        <h1 className="text-2xl font-semibold text-charcoal">Conta criada!</h1>
+        <p className="max-w-sm text-charcoal/70">
           Enviamos um e-mail de verificação para <strong>{form.email}</strong>.
           Confirme o cadastro para acessar a plataforma.
         </p>
         <button
           type="button"
           onClick={() => navigate('/')}
-          className="rounded-full bg-flame px-8 py-3 text-base font-semibold text-cream transition-colors hover:bg-orange"
+          className="rounded-full bg-steel px-8 py-3 text-base font-semibold text-white transition-colors hover:bg-charcoal"
         >
           Voltar
         </button>
@@ -109,11 +109,11 @@ export default function Cadastro() {
   }
 
   return (
-    <section className="flex min-h-svh flex-1 flex-col items-center justify-center gap-6 bg-cream-light px-6 py-12">
+    <section className="flex min-h-svh flex-1 flex-col items-center justify-center gap-6 bg-sage px-6 py-12">
       <div className="flex w-full max-w-md flex-col gap-6 rounded-2xl bg-white p-8 shadow-sm">
         <div className="flex flex-col gap-1">
-          <h1 className="text-2xl font-semibold text-dark">Criar conta</h1>
-          <p className="text-sm text-dark/70">
+          <h1 className="text-2xl font-semibold text-charcoal">Criar conta</h1>
+          <p className="text-sm text-charcoal/70">
             Cadastre-se para começar a acompanhar suas leituras no Book Rats.
           </p>
         </div>
@@ -170,7 +170,7 @@ export default function Cadastro() {
           />
 
           {submitError && (
-            <p role="alert" className="text-sm font-medium text-flame">
+            <p role="alert" className="text-sm font-medium text-erro">
               {submitError}
             </p>
           )}
@@ -179,14 +179,14 @@ export default function Cadastro() {
             <button
               type="submit"
               disabled={submitting}
-              className="rounded-full bg-flame px-6 py-2.5 text-sm font-semibold text-cream transition-colors hover:bg-orange disabled:cursor-not-allowed disabled:opacity-60"
+              className="rounded-full bg-steel px-6 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-charcoal disabled:cursor-not-allowed disabled:opacity-60"
             >
               {submitting ? 'Criando conta...' : 'Criar nova conta'}
             </button>
             <button
               type="button"
               onClick={() => navigate('/')}
-              className="rounded-full px-4 py-2.5 text-sm font-medium text-dark/60 hover:text-dark"
+              className="rounded-full px-4 py-2.5 text-sm font-medium text-moss hover:text-charcoal"
             >
               Voltar
             </button>

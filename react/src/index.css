@@ -1,11 +1,14 @@
 @import 'tailwindcss';
 
 @theme {
-  --color-cream: #ffedbf;
-  --color-cream-light: #f8e4c1;
-  --color-orange: #f7803c;
-  --color-flame: #f54828;
-  --color-dark: #2e0d23;
+  --color-sky: #b2d9f7;
+  --color-steel: #487aa1;
+  --color-charcoal: #3d3c3b;
+  --color-moss: #7c8071;
+  --color-sage: #dde3ca;
+
+  /* Fora da paleta: usada só em mensagens e bordas de erro */
+  --color-erro: #c62828;
 }
 
 :root {
@@ -24,7 +27,7 @@
 
 body {
   margin: 0;
-  background-color: var(--color-cream-light);
+  background-color: var(--color-sage);
 }
 
 #root {
