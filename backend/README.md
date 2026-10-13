@@ -66,12 +66,44 @@ backend/
 ├── src/
 │   ├── server.js                 # ponto de entrada
 │   ├── app.js                    # configuração do Express
+│   ├── config/                   # acesso às variáveis de ambiente
+│   ├── domain/                   # entidades e erros de negócio
+│   ├── middlewares/              # tratamento central de erros
 │   ├── routes/                   # definição das rotas HTTP
-│   ├── controllers/              # tratamento das requisições
-│   └── services/                 # regras de negócio
+│   ├── controllers/              # tradução HTTP -> serviço
+│   └── services/                 # casos de uso
+├── test/                         # testes automatizados (node --test)
 ├── .env.example
 ├── .gitignore
 └── package.json
 ```
 
-Em `src/services/usuarios.service.js` o usuário cadastrado é mantido em memória. A persistência em banco de dados será implementada em uma sprint futura, mantendo o contrato da API.
+## Arquitetura em camadas
+
+A API segue uma separação de responsabilidades em que cada camada depende
+apenas da camada de domínio:
+
+| Camada | Responsabilidade |
+|---|---|
+| `routes` | Mapeia método + caminho para um controller |
+| `controllers` | Traduz a requisição HTTP e delega ao serviço (controller enxuto) |
+| `services` | Casos de uso e coordenação das regras |
+| `domain` | Entidades (`Usuario`) e erros de negócio (`AppError`) |
+| `middlewares` | Tratamento centralizado de erros |
+
+Erros de negócio são sinalizados pela camada de domínio com `AppError`
+(código + status HTTP) e convertidos em respostas padronizadas
+(`{ code, message }`) pelo middleware `errorHandler`.
+
+Os dados do usuário são mantidos em memória (`src/services/usuarios.service.js`).
+A persistência em banco de dados será implementada em uma sprint futura,
+mantendo o contrato da API.
+
+## Testes
+
+```bash
+cd backend
+npm test
+```
+
+Executa a suíte com o runner nativo do Node (`node --test`).
