@@ -19,8 +19,8 @@ $tags = @(
 foreach ($tag in $tags) {
   $existente = git tag -l $tag.Nome
   if ($existente) {
-    Write-Host "Tag $($tag.Nome) ja existe; recriando..."
-    git tag -d $tag.Nome | Out-Null
+    Write-Host "Tag $($tag.Nome) ja existe; mantendo."
+    continue
   }
   git tag -a $tag.Nome -m $tag.Mensagem
   Write-Host "Tag $($tag.Nome) criada."
