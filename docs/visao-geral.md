@@ -21,7 +21,7 @@ Atualmente, usam planilhas soltas ou anotações em papel que não engajam, resu
 | Stakeholder | Necessidade/interesse | Como será envolvido ou representado |
 |---|---|---|
 | `Leitor / Usuário principal` | `Acompanhar progresso, registrar leituras, visualizar estatísticas e manter o hábito.` | `Testes de usabilidade, feedbacks e definição de jornadas de registro diário.` |
-| `Administrador` | `Gerenciar catálogo de livros, moderar dados e acompanhar métricas de uso gerais.` | `Definição de regras de banco de dados e painel de controle básico.` |
+| `Administrador` | `Gerenciar catálogo de livros e moderar dados.` | `Fora do MVP: nenhuma história de usuário o contempla até a Sprint 8.` |
 
 ## 3. Visão do produto
 
@@ -43,7 +43,7 @@ Atualmente, usam planilhas soltas ou anotações em papel que não engajam, resu
 - `Registro diário de páginas lidas e tempo dedicado.`
 
 ### Fora do escopo
-- `Rede social robusta com feed público e curtidas entre usuários.`
+- `Rede social aberta com feed público e perfis públicos. O feed das HUs 07 e 08 é restrito a grupos fechados de amigos e faz parte do produto.`
 - `E-reader integrado para leitura de livros digitais diretamente no app.`
 
 ## 5. Restrições e premissas
@@ -61,4 +61,5 @@ Atualmente, usam planilhas soltas ou anotações em papel que não engajam, resu
 
 | Data/sprint | Mudança | Motivo | Issue/decisão relacionada |
 |---|---|---|---|
-| Sprint 1 | Criação da visão inicial | Início do projeto | `#01` |
+| Sprint 1 | Criação da visão inicial | Início do projeto | BR-01 ([#49](https://github.com/alvaroXisto/Trabalho-Eng-Software---Book-Rats/issues/49)) |
+| Sprint 2 | Escopo reconciliado: feed restrito a grupos fechados passa a fazer parte do produto; perfil Administrador removido do MVP | A visão inicial excluía o feed, mas o README e as HUs 07 e 08 o preveem; nenhuma HU trata de administração | BR-06 ([#22](https://github.com/alvaroXisto/Trabalho-Eng-Software---Book-Rats/issues/22)) |

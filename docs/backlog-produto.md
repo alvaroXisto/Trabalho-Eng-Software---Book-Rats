@@ -1,7 +1,7 @@
 # Backlog do produto — BookRats
 
 - **GitHub Project (backlog operacional):** https://github.com/users/alvaroXisto/projects/2/views/1
-- **Versão do documento:** sprint 1 (tag `sprint-01`)
+- **Versão do documento:** sprint 2 (tag `sprint-02`)
 - **Última atualização:** 23/11/2026 (entrega em atraso autorizada pelo professor)
 
 ## Como o backlog é priorizado
@@ -30,10 +30,10 @@ Cada item é uma Issue com título `[BR-xx] ...`. A prioridade (Alta, Média, Ba
 | BR-02 ([#18](https://github.com/alvaroXisto/Trabalho-Eng-Software---Book-Rats/issues/18)) | Configurar GitHub Project, rótulos e backlog inicial | scrum | Alta | @alvaroXisto | 1 | — | Concluído |
 | BR-03 ([#19](https://github.com/alvaroXisto/Trabalho-Eng-Software---Book-Rats/issues/19)) | Criar estrutura inicial do frontend (React, Vite, Tailwind) | técnica | Alta | @duds-gif | 1 | — | Concluído |
 | BR-04 ([#20](https://github.com/alvaroXisto/Trabalho-Eng-Software---Book-Rats/issues/20)) | Criar estrutura inicial do backend (Node, Express) com rota de saúde | técnica | Alta | @oMaike | 1 | RNF-05 | Concluído |
-| BR-05 ([#21](https://github.com/alvaroXisto/Trabalho-Eng-Software---Book-Rats/issues/21)) | Redigir histórias de usuário HU 00 a HU 08 | requisito | Alta | @alvaroXisto | 2 | RF-01 a RF-09 | A fazer |
-| BR-06 ([#22](https://github.com/alvaroXisto/Trabalho-Eng-Software---Book-Rats/issues/22)) | Especificar RF, RNF, RN e critérios de aceitação em requisitos.md | requisito | Alta | @Reginald2022 | 2 | RF-01 a RF-09; RNF-01 a RNF-07 | A fazer |
-| BR-07 ([#23](https://github.com/alvaroXisto/Trabalho-Eng-Software---Book-Rats/issues/23)) | HU-01: tela de cadastro de usuário com validações | funcionalidade | Alta | @duds-gif | 2 | RF-01 | A fazer |
-| BR-08 ([#24](https://github.com/alvaroXisto/Trabalho-Eng-Software---Book-Rats/issues/24)) | HU-01: endpoint POST /api/usuarios com e-mail único | funcionalidade | Alta | @oMaike | 2 | RF-01 | A fazer |
+| BR-05 ([#21](https://github.com/alvaroXisto/Trabalho-Eng-Software---Book-Rats/issues/21)) | Redigir histórias de usuário HU 00 a HU 08 | requisito | Alta | @alvaroXisto | 2 | RF-01 a RF-09 | Concluído |
+| BR-06 ([#22](https://github.com/alvaroXisto/Trabalho-Eng-Software---Book-Rats/issues/22)) | Especificar RF, RNF, RN e critérios de aceitação em requisitos.md | requisito | Alta | @Reginald2022 | 2 | RF-01 a RF-09; RNF-01 a RNF-07 | Concluído |
+| BR-07 ([#23](https://github.com/alvaroXisto/Trabalho-Eng-Software---Book-Rats/issues/23)) | HU-01: tela de cadastro de usuário com validações | funcionalidade | Alta | @duds-gif | 2 | RF-01 | Concluído |
+| BR-08 ([#24](https://github.com/alvaroXisto/Trabalho-Eng-Software---Book-Rats/issues/24)) | HU-01: endpoint POST /api/usuarios com e-mail único | funcionalidade | Alta | @oMaike | 2 | RF-01 | Concluído |
 | BR-28 ([#40](https://github.com/alvaroXisto/Trabalho-Eng-Software---Book-Rats/issues/40)) | HU-00: login de usuário | funcionalidade | Alta | @Reginald2022 | — | RF-02 | A fazer |
 | BR-29 ([#41](https://github.com/alvaroXisto/Trabalho-Eng-Software---Book-Rats/issues/41)) | HU-02: buscar livros em API externa | funcionalidade | Média | @Reginald2022 | — | RF-03 | A fazer |
 | BR-30 ([#42](https://github.com/alvaroXisto/Trabalho-Eng-Software---Book-Rats/issues/42)) | HU-03: organizar biblioteca (Quero ler, Lendo, Lidos) | funcionalidade | Alta | @Reginald2022 | — | RF-04 | A fazer |
@@ -46,5 +46,5 @@ Cada item é uma Issue com título `[BR-xx] ...`. A prioridade (Alta, Média, Ba
 
 ## Sprint corrente
 
-Itens da sprint 1: BR-01 ([#49](https://github.com/alvaroXisto/Trabalho-Eng-Software---Book-Rats/issues/49)), BR-02 ([#18](https://github.com/alvaroXisto/Trabalho-Eng-Software---Book-Rats/issues/18)), BR-03 ([#19](https://github.com/alvaroXisto/Trabalho-Eng-Software---Book-Rats/issues/19)), BR-04 ([#20](https://github.com/alvaroXisto/Trabalho-Eng-Software---Book-Rats/issues/20)). Detalhes em [`docs/sprints/sprint-01.md`](sprints/sprint-01.md).
+Itens da sprint 2: BR-05 ([#21](https://github.com/alvaroXisto/Trabalho-Eng-Software---Book-Rats/issues/21)), BR-06 ([#22](https://github.com/alvaroXisto/Trabalho-Eng-Software---Book-Rats/issues/22)), BR-07 ([#23](https://github.com/alvaroXisto/Trabalho-Eng-Software---Book-Rats/issues/23)), BR-08 ([#24](https://github.com/alvaroXisto/Trabalho-Eng-Software---Book-Rats/issues/24)). Detalhes em [`docs/sprints/sprint-02.md`](sprints/sprint-02.md).
 

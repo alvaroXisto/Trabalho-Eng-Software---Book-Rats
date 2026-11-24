@@ -41,6 +41,7 @@
 |---|---|
 | Visão geral | [docs/visao-geral.md](docs/visao-geral.md) |
 | Backlog do produto | [docs/backlog-produto.md](docs/backlog-produto.md) |
+| Requisitos | [docs/requisitos/requisitos.md](docs/requisitos/requisitos.md) |
 | Sprints | [docs/sprints/](docs/sprints/) |
 
 ## 4. Estrutura do repositório e como executar
