@@ -9,7 +9,7 @@
 | Turma/semestre | Engenharia de Software — 2026/2 |
 | Professor | Prof. Johnatan Oliveira |
 | Link do GitHub Project | `https://github.com/users/alvaroXisto/projects/2/views/1` |
-| Link da aplicação publicada | `[COLAR LINK ]` |
+| Link da aplicação publicada | Não publicada (execução local, ver seção 4) |
 | Link do vídeo final | `[PREENCHER NA ENTREGA FINAL]` |
 
 ### Integrantes
@@ -34,3 +34,21 @@
 - `Compartilhar postagens`
 - `Responder a postagens de outros usuários`
 - `Sistema de recompensa`
+
+## 3. Documentação
+
+| Documento | Caminho |
+|---|---|
+| Visão geral | [docs/visao-geral.md](docs/visao-geral.md) |
+| Backlog do produto | [docs/backlog-produto.md](docs/backlog-produto.md) |
+| Sprints | [docs/sprints/](docs/sprints/) |
+
+## 4. Estrutura do repositório e como executar
+
+**Equivalências ao Apêndice A do regulamento:** `src/` corresponde a `react/src/` (frontend) e `backend/src/` (API); `tests/` corresponde a `backend/test/`; `public/` corresponde a `react/public/`.
+
+**Requisito:** Node.js 20 ou superior.
+
+**Backend:** `cd backend && cp .env.example .env && npm install && npm run dev` (http://localhost:3000/api/health).
+
+**Frontend:** `cd react && npm install && npm run dev` (http://localhost:5173).
