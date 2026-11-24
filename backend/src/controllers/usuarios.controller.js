@@ -1,28 +1,24 @@
-import { criarUsuario } from '../services/usuarios.service.js'
+import { usuariosService } from '../services/usuarios.service.js'
 
-export async function cadastrarUsuario(req, res) {
-  const { nome, sobrenome, email } = req.body ?? {}
-
-  if (!nome || !sobrenome || !email) {
-    return res.status(400).json({
-      code: 'DADOS_INCOMPLETOS',
-      message: 'Nome, sobrenome e e-mail são obrigatórios.',
-    })
-  }
-
+/**
+ * Controller enxuto: traduz a requisição HTTP em uma chamada ao serviço
+ * e devolve a resposta. Erros de domínio seguem para o middleware central
+ * (issue #26 / BR-12), sem duplicação de tratamento.
+ */
+export async function cadastrarUsuario(req, res, next) {
   try {
-    const usuario = await criarUsuario({ nome, sobrenome, email })
+    const usuario = await usuariosService.cadastrar(req.body)
     return res.status(201).json(usuario)
-  } catch (err) {
-    if (err.code === 'EMAIL_JA_CADASTRADO') {
-      return res.status(409).json({
-        code: err.code,
-        message: err.message,
-      })
-    }
-    return res.status(500).json({
-      code: 'ERRO_INTERNO',
-      message: 'Erro inesperado ao processar a requisição.',
-    })
+  } catch (erro) {
+    return next(erro)
+  }
+}
+
+export async function autenticarUsuario(req, res, next) {
+  try {
+    const usuario = await usuariosService.autenticar(req.body)
+    return res.status(200).json(usuario)
+  } catch (erro) {
+    return next(erro)
   }
 }

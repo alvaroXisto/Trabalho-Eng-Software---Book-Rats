@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: GitHub Project do BookRats
+    url: https://github.com/users/alvaroXisto/projects/2/views/1
+    about: Consulte o backlog operacional e o quadro de status.
+  - name: Documentação do projeto
+    url: https://github.com/alvaroXisto/Trabalho-Eng-Software---Book-Rats/tree/main/docs
+    about: Visão geral, requisitos, modelagem, arquitetura, testes e sprints.

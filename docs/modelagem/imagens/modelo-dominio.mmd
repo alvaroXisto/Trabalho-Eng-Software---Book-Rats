@@ -1,0 +1,76 @@
+classDiagram
+  class Usuario {
+    +int id
+    +string nome
+    +string sobrenome
+    +string email
+    +string senhaHash
+    +string status
+    +criar()
+    +paraRespostaPublica()
+  }
+
+  class Grupo {
+    +int id
+    +string nome
+  }
+
+  class Livro {
+    +int id
+    +string titulo
+    +string autor
+    +string genero
+    +string editora
+    +int totalPaginas
+    +string capaUrl
+    +int ano
+    +string arquivoUrl
+  }
+
+  class ItemBiblioteca {
+    +int id
+    +string situacao
+    +datetime atualizadoEm
+  }
+
+  class SessaoLeitura {
+    +int id
+    +int paginaInicial
+    +int paginaFinal
+    +int minutosLidos
+    +string comentario
+    +datetime iniciadaEm
+    +datetime encerradaEm
+  }
+
+  class Meta {
+    +int id
+    +string metrica
+    +decimal valor
+    +string periodo
+    +date inicio
+    +date fim
+  }
+
+  class Postagem {
+    +int id
+    +string legenda
+    +datetime criadaEm
+  }
+
+  class Reacao {
+    +int id
+    +string emoji
+    +datetime criadaEm
+  }
+
+  Usuario "1" --> "*" ItemBiblioteca : possui
+  ItemBiblioteca "*" --> "1" Livro : referencia
+  Usuario "1" --> "*" SessaoLeitura : registra
+  SessaoLeitura "*" --> "1" Livro : sobre
+  Usuario "1" --> "*" Meta : define
+  Usuario "1" --> "*" Postagem : publica
+  Postagem "*" --> "1" SessaoLeitura : origina-se de
+  Postagem "1" --> "*" Reacao : recebe
+  Grupo "1" --> "*" Usuario : agrupa
+  Grupo "1" --> "*" Postagem : compartilha

@@ -1,0 +1,14 @@
+flowchart TD
+  A([Início]) --> B[Seleciona livro da biblioteca]
+  B --> C{Já houve leitura deste livro?}
+  C -->|Sim| D[Página inicial = página final da última sessão]
+  C -->|Não| E[Página inicial = 1]
+  D --> F[Inicia cronômetro]
+  E --> F
+  F --> G{Usuário pausa?}
+  G -->|Sim| H[Pausa cronômetro]
+  H --> F
+  G -->|Não| I[Encerra cronômetro]
+  I --> J[Informa página final e comentário opcional]
+  J --> K[Publicar sessão no grupo]
+  K --> L([Fim])

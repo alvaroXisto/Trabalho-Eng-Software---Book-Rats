@@ -1,16 +1,72 @@
-# React + Vite
+# BookRats Web
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Front-end do BookRats, feito com React 19, Vite 8, Tailwind CSS 4 e React Router 7.
 
-Currently, two official plugins are available:
+## Como executar
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+```bash
+cd react
+cp .env.example .env      # Windows: copy .env.example .env
+npm install
+npm run dev
+```
 
-## React Compiler
+Acesse `http://localhost:5173`.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+> O back-end deve estar em execução em `http://localhost:3000` (ver `backend/README.md`).
 
-## Expanding the ESLint configuration
+## Variáveis de ambiente
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+| Variável | Padrão | Descrição |
+|---|---|---|
+| `VITE_API_URL` | `http://localhost:3000/api` | URL base da API (sem barra final) |
+
+## Scripts
+
+| Comando | Descrição |
+|---|---|
+| `npm run dev` | Servidor de desenvolvimento com HMR |
+| `npm run build` | Build de produção em `dist/` |
+| `npm run lint` | ESLint |
+| `npm run preview` | Pré-visualização do build |
+
+## Telas
+
+| Rota | Tela | Requisito |
+|---|---|---|
+| `/` | Página inicial com proposta e CTA | — |
+| `/cadastro` | Cadastro de usuário (HU-01) | RF-01 |
+| `/login` | Login de usuário (HU-00) | RF-02 |
+
+## Estrutura
+
+```text
+react/
+├── public/
+├── src/
+│   ├── assets/
+│   ├── components/          # Header, Hero, AuthLayout, FormField
+│   ├── pages/               # Home, Cadastro, Login
+│   ├── routes/              # AppRoutes
+│   ├── services/            # authService (API) e sessionService
+│   ├── App.jsx
+│   ├── index.css            # Tailwind + paleta
+│   └── main.jsx
+├── .env.example
+└── vite.config.js
+```
+
+## Integração com a API
+
+O serviço [`src/services/authService.js`](src/services/authService.js) usa `fetch` com `VITE_API_URL`, timeout de 10 segundos e tratamento de erros por código (`EMAIL_JA_CADASTRADO`, `CREDENCIAIS_INVALIDAS`, `ERRO_DE_REDE` etc.).
+
+O `sessionService.js` guarda apenas os dados públicos do usuário em `sessionStorage` para exibir o estado logado. **Não é um mecanismo de autenticação seguro** — token/JWT estão no backlog futuro.
+
+## Qualidade
+
+```bash
+npm run lint
+npm run build
+```
+
+Ambos devem terminar sem erros (verificado em 23/11/2026).

@@ -81,9 +81,8 @@ export default function Cadastro() {
       setSuccess(true)
     } catch (error) {
       setSubmitError(
-        error?.code === 'EMAIL_JA_CADASTRADO'
-          ? error.message
-          : 'Não foi possível concluir o cadastro. Tente novamente.',
+        error?.message ||
+          'Não foi possível concluir o cadastro. Tente novamente.',
       )
     } finally {
       setSubmitting(false)
@@ -96,8 +95,10 @@ export default function Cadastro() {
         <div className="flex flex-col items-center gap-4 text-center">
           <h1 className="text-2xl font-semibold text-charcoal">Conta criada!</h1>
           <p className="max-w-sm text-charcoal/70">
-            Enviamos um e-mail de verificação para <strong>{form.email}</strong>.
-            Confirme o cadastro para acessar a plataforma.
+            O cadastro de <strong>{form.email}</strong> foi registrado com
+            status <strong>não validado</strong>. Nesta versão acadêmica o
+            e-mail de verificação ainda não é enviado; a conta já pode ser
+            usada para demonstração na tela de login.
           </p>
           <button
             type="button"

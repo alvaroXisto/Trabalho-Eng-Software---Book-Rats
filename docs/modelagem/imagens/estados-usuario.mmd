@@ -1,0 +1,7 @@
+stateDiagram-v2
+  [*] --> NaoValidado : cadastro criado
+  NaoValidado --> Autenticado : login com credenciais válidas
+  Autenticado --> NaoValidado : sessão encerrada / logout
+  NaoValidado --> Validado : confirmação de e-mail (trabalho futuro)
+  Validado --> Autenticado : login com credenciais válidas
+  Autenticado --> [*] : conta excluída (futuro)

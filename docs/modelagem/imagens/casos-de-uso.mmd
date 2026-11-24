@@ -1,0 +1,33 @@
+flowchart LR
+  Visitante((Visitante))
+  Usuario((Usuário))
+  Admin((Administrador))
+
+  subgraph BookRats[BookRats]
+    UC0[Fazer login]
+    UC1[Cadastrar usuário]
+    UC2[Buscar livro]
+    UC3[Organizar biblioteca]
+    UC4[Cadastrar livro manualmente]
+    UC5[Registrar leitura]
+    UC6[Definir e visualizar metas]
+    UC7[Visualizar feed]
+    UC8[Publicar postagem]
+    UC9[Moderar conteúdo]
+  end
+
+  Visitante --> UC0
+  Visitante --> UC1
+  Usuario --> UC0
+  Usuario --> UC2
+  Usuario --> UC3
+  Usuario --> UC4
+  Usuario --> UC5
+  Usuario --> UC6
+  Usuario --> UC7
+  Usuario --> UC8
+  Admin -.-> UC9
+
+  UC2 -.->|include| UC3
+  UC5 -.->|include| UC8
+  UC8 -.->|include| UC3

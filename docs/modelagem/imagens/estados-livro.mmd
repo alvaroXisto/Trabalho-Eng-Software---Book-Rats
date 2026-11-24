@@ -1,0 +1,9 @@
+stateDiagram-v2
+  [*] --> QueroLer : adiciona à biblioteca
+  QueroLer --> Lendo : abre o livro
+  Lendo --> Lido : marca como lido
+  Lido --> Lendo : reinicia leitura
+  Lendo --> QueroLer : move para Quero ler
+  QueroLer --> [*] : exclui
+  Lendo --> [*] : exclui
+  Lido --> [*] : exclui

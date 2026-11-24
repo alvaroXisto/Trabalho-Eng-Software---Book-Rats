@@ -1,0 +1,38 @@
+sequenceDiagram
+  autonumber
+  actor U as Usuário
+  participant F as SPA React
+  participant C as Controller
+  participant S as Serviço de usuários
+  participant V as Validador
+  participant Rep as Repositório
+  participant Sec as Módulo de senha
+
+  U->>F: Preenche o formulário e envia
+  F->>F: Validação local (campos, e-mail, senha)
+  F->>C: POST /api/usuarios
+  C->>S: cadastrar(dados)
+  S->>V: validarCadastroUsuario(dados)
+  alt Dados inválidos
+    V-->>S: ErroDeDominio (400)
+    S-->>C: propaga erro
+    C-->>F: 400 { code, message }
+    F-->>U: Destaca campos e exibe mensagem
+  else Dados válidos
+    V-->>S: dados normalizados
+    S->>Rep: buscarPorEmail(email)
+    Rep-->>S: usuário ou null
+    alt E-mail já cadastrado
+      S-->>C: ErroDeDominio EMAIL_JA_CADASTRADO (409)
+      C-->>F: 409 { code, message }
+      F-->>U: Já existe um usuário com o e-mail informado.
+    else E-mail único
+      S->>Sec: gerarHashSenha(senha)
+      Sec-->>S: hash scrypt + salt
+      S->>Rep: salvar(Usuario)
+      Rep-->>S: usuário com id
+      S-->>C: dados públicos (sem hash)
+      C-->>F: 201 { id, nome, status }
+      F-->>U: Conta criada com status não validado
+    end
+  end
