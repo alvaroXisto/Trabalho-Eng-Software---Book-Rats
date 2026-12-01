@@ -157,4 +157,4 @@ const servico = criarServicoUsuarios({ repositorio })
 | CT-17 | Listagem sem expor hashes. |
 | Teste com `InMemoryUsuariosRepository` | Troca de implementação sem alterar o serviço. |
 
-> Execução: `cd backend && npm test` — 39 verificações, 0 falhas (23/11/2026).
+> Execução: `cd backend && npm test` — 61 verificações, 0 falhas (30/11/2026).

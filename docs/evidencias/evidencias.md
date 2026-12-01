@@ -6,7 +6,7 @@ Este diretório centraliza as evidências complementares do projeto.
 
 | Evidência | Onde encontrar |
 |---|---|
-| Execução da suíte de testes (39/39) | [`../testes/evidencias-testes.md`](../testes/evidencias-testes.md) |
+| Execução da suíte de testes (61/61) | [`../testes/evidencias-testes.md`](../testes/evidencias-testes.md) |
 | Plano e matriz de testes | [`../testes/plano-de-testes.md`](../testes/plano-de-testes.md) |
 | Código dos testes | [`../../backend/test`](../../backend/test) |
 | Configuração de CI | [`../../.github/workflows/ci.yml`](../../.github/workflows/ci.yml) |

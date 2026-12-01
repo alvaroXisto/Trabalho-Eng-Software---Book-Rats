@@ -270,7 +270,14 @@ curl -X POST http://localhost:3000/api/usuarios \
 | `SENHA_NAO_CONFERE` | 400 | Confirmação diferente da senha |
 | `EMAIL_JA_CADASTRADO` | 409 | E-mail já existe |
 | `CREDENCIAIS_INVALIDAS` | 401 | E-mail ou senha incorretos |
+| `USUARIO_INVALIDO` | 400 | Identificador de usuário inválido |
 | `USUARIO_NAO_ENCONTRADO` | 404 | Usuário inexistente |
+| `LIVRO_OBRIGATORIO` | 400 | Livro não informado |
+| `TEXTO_OBRIGATORIO` | 400 | Comentário vazio no feed |
+| `TEXTO_LONGO` | 400 | Comentário acima de 280 caracteres |
+| `PAGINA_INVALIDA` | 400 | Página fora do intervalo do livro |
+| `LIVRO_JA_CONCLUIDO` | 400 | Tentativa de registrar leitura em livro concluído |
+| `ANO_INVALIDO` | 400 | Ano da meta fora do intervalo permitido |
 | `LIVRO_NAO_ENCONTRADO` | 404 | Livro fora do catálogo |
 | `LIVRO_JA_NA_BIBLIOTECA` | 409 | Livro repetido na biblioteca |
 | `ITEM_NAO_ENCONTRADO` | 404 | Item fora da biblioteca do usuário |
@@ -300,6 +307,14 @@ npm run build
 **Situação em 30/11/2026:** 61 testes aprovados, 0 falhas; lint sem erros; build concluído. Detalhes em [docs/testes/evidencias-testes.md](docs/testes/evidencias-testes.md).
 
 O workflow [`.github/workflows/ci.yml`](.github/workflows/ci.yml) executa esses comandos em `push` e `pull_request` para `main`.
+
+Verificação funcional rápida da API (sobe uma instância isolada, testa as rotas principais e encerra):
+
+```bash
+node scripts/verificar-api.mjs
+```
+
+O script `node scripts/seed-demo.mjs` popula a conta e os dados de demonstração quando o backend está em execução.
 
 ## 9. Scrum e organização do trabalho
 

@@ -38,7 +38,7 @@ Consolidar a aplicação e a documentação, executar a validação final, confi
 ## 5. Artefato central da disciplina
 
 - **Arquivo:** [`docs/testes/evidencias-testes.md`](../testes/evidencias-testes.md)
-- **Conteúdo produzido:** resumo dos testes executados (39/39), saída de `npm test`, lint e build, análise dos 7 defeitos e correções, situação final dos requisitos, limitações, trabalhos futuros e síntese das 8 sprints.
+- **Conteúdo produzido:** resumo dos testes executados (61/61), saída de `npm test`, lint e build, análise dos 7 defeitos e correções, situação final dos requisitos, limitações, trabalhos futuros e síntese das 8 sprints.
 - **Relação com o conteúdo da disciplina:** validação final, análise de resultados, confronto requisitos × implementação e fechamento técnico.
 
 ## 6. Artefatos anteriores atualizados
@@ -66,7 +66,7 @@ Consolidar a aplicação e a documentação, executar a validação final, confi
 
 | Item | Issue/Requisito | Artefato ou código | Commit/Teste/Evidência |
 |---|---|---|---|
-| Evidências de testes | BR-24 / RNF-04 | `docs/testes/evidencias-testes.md` | Saída de `npm test` (39/39) |
+| Evidências de testes | BR-24 / RNF-04 | `docs/testes/evidencias-testes.md` | Saída de `npm test` (61/61) |
 | Uso de IA | BR-24 | `docs/uso-de-ia.md` | Documento |
 | Autoavaliação | BR-24 | `rubrica/autoavaliacao-entregas.md` | Documento |
 | CI | BR-25 / RNF-04 | `.github/workflows/ci.yml` | Aba Actions |

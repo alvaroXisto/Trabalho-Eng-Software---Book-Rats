@@ -17,7 +17,7 @@
 | 8 | 0,75 | 0,70 | 0,45 | 0,50 | **2,40** |
 | **Total** | — | — | — | — | **19,50 / 20,00** |
 
-> A entrega e apresentação final (5,0 pontos) **não foi autoavaliada**, pois a tag `versao-final` ainda será publicada em 30/11/2026. Os slides foram produzidos; o vídeo não será entregue por decisão do grupo.
+> A entrega e apresentação final (5,0 pontos) foi consolidada em 30/11/2026: tag `versao-final` publicada, slides atualizados com capturas reais e telas de produto implementadas. O vídeo de até 10 minutos será gravado manualmente pela equipe.
 
 ## 2. Justificativas por sprint
 
@@ -73,9 +73,9 @@
 ### Sprint 8 — 2,40
 
 - **Artefato central:** evidências completas, análise de defeitos, situação dos requisitos e limitações.
-- **Incremento:** versão estável, CI configurado e build/lint verdes; funcionalidades de produto permanecem no backlog.
-- **Scrum/gestão:** dois itens planejados concluídos; a revisão final depende da publicação das tags e links no UFLA Virtual.
-- **GitHub/doc:** documentação completa; slides produzidos; deploy pendente; vídeo cancelado por decisão do grupo.
+- **Incremento:** versão estável, CI configurado e build/lint verdes; no complemento final foram entregues catálogo, biblioteca, leitura, metas, feed e perfil, com 61 testes.
+- **Scrum/gestão:** itens planejados concluídos; revisão final consolidada com tag `versao-final` e 61 testes verdes.
+- **GitHub/doc:** documentação completa; slides atualizados com capturas reais; deploy pendente; vídeo será gravado manualmente pela equipe.
 
 ## 3. Pontos fortes do grupo
 
@@ -90,19 +90,19 @@
 - Publicar a aplicação ou registrar claramente a execução local (já documentada).
 - Ampliar a suíte para testes de interface (E2E) e para as funcionalidades do backlog.
 - Implementar persistência real e sessão por token.
-- Produzir os slides em PDF até 30/11 (feito) e registrar a decisão de não produzir o vídeo.
+- Slides em PDF atualizados até 30/11 (feito) e vídeo de até 10 minutos a ser gravado manualmente pela equipe.
 
 ## 5. Checklist final da disciplina
 
 - [x] README com problema, solução, integrantes, tecnologias e execução.
 - [x] Documentação de requisitos, modelagem, decisões, padrões, arquitetura e testes.
 - [x] Product Backlog e documentação das 8 sprints.
-- [x] Evidências de testes (39/39) e resultados.
+- [x] Evidências de testes (61/61) e resultados.
 - [x] Registro de uso de IA.
 - [x] Limitações e trabalhos futuros.
 - [x] CI configurado.
 - [x] Slides em PDF em `docs/apresentacao/BookRats-slides.pdf`.
-- [ ] Vídeo de 7 a 10 minutos — **não será entregue por decisão do grupo**.
+- [ ] Vídeo de até 10 minutos — gravação manual da equipe (roteiro em `docs/apresentacao/roteiro-video.md`).
 - [ ] Tag `versao-final` publicada.
 - [ ] Links enviados no UFLA Virtual.
 

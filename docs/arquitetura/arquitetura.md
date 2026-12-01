@@ -130,7 +130,7 @@ flowchart LR
 | RNF-01 Manutenibilidade | Camadas + domínio isolado de HTTP; controller magro. | `backend/src/{routes,controllers,services,domain}` |
 | RNF-02 Segurança | Hash `scrypt` com salt; resposta pública sem `senhaHash`; erro genérico no login. | `security/senha.js`, `domain/Usuario.js`, testes CT-04/07/16 |
 | RNF-03 Usabilidade | SPA com validação por campo e mensagens; layout responsivo. | `react/src/pages`, `components/FormField.jsx` |
-| RNF-04 Testabilidade | Serviço testável por injeção; 39 verificações; CI. | `backend/test`, `.github/workflows/ci.yml` |
+| RNF-04 Testabilidade | Serviço testável por injeção; 61 verificações; CI. | `backend/test`, `.github/workflows/ci.yml` |
 | RNF-05 Portabilidade | `config/env.js`, `.env.example`, `VITE_API_URL`. | `backend/.env.example`, `react/.env.example` |
 | RNF-06 Desempenho | `scrypt` com parâmetros padrão; operações locais abaixo de 500 ms. | Testes de serviço/API |
 | RNF-07 Disponibilidade | `GET /api/health` + log de erros inesperados. | `routes/health.routes.js`, `middlewares/errorHandler.js` |

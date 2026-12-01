@@ -188,13 +188,13 @@ O workflow [`.github/workflows/ci.yml`](../../.github/workflows/ci.yml) executa 
 | RF-10 Validação | ✅ Atendido | Validador + erros padronizados; CT-01, CT-02, CT-08 a CT-13, CT-19, CT-23 a CT-26. |
 | RNF-01 Manutenibilidade | ✅ Atendido | Camadas e domínio isolado; revisão + testes. |
 | RNF-02 Segurança de senha | ✅ Atendido | `scrypt` + salt + `timingSafeEqual`; CT-04, CT-07, CT-16, CT-28. |
-| RNF-03 Usabilidade | 🟡 Parcial | Validação por campo e layout responsivo; testes manuais pendentes de captura. |
+| RNF-03 Usabilidade | 🟡 Parcial | Validação por campo, layout responsivo e capturas reais em `docs/apresentacao/imagens/`; falta teste com usuários externos. |
 | RNF-04 Testabilidade | ✅ Atendido | 61 verificações + CI configurado. |
 | RNF-05 Portabilidade | ✅ Atendido | `.env.example` nos dois projetos e README. |
 | RNF-06 Desempenho | ✅ Atendido (local) | Operações entre 65 ms e 155 ms. |
 | RNF-07 Disponibilidade | ✅ Atendido | `GET /api/health` e tratamento de erros. |
 
-**Resumo:** 10 requisitos atendidos, 3 parciais, 1 não atendido (upload manual). Nenhum requisito obrigatório da entrega atual ficou sem evidência.
+**Resumo (requisitos funcionais):** 5 atendidos (RF-01, RF-03, RF-04, RF-09 e RF-10), 4 parciais (RF-02, RF-06, RF-07 e RF-08) e 1 não atendido (RF-05, upload manual). Nos RNFs, RNF-01, RNF-02 e RNF-04 a RNF-07 estão atendidos; RNF-03 é parcial. Nenhum requisito obrigatório da entrega atual ficou sem evidência.
 
 ## 5. Limitações conhecidas e trabalhos futuros
 

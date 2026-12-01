@@ -14,6 +14,10 @@ npm test
 if ($LASTEXITCODE -ne 0) { Pop-Location; throw "Falha nos testes do backend." }
 Pop-Location
 
+Write-Host "=== API: verificacao funcional ==="
+node (Join-Path $raiz "scripts/verificar-api.mjs")
+if ($LASTEXITCODE -ne 0) { throw "Falha na verificacao funcional da API." }
+
 Write-Host "=== Frontend: instalando dependencias ==="
 Push-Location (Join-Path $raiz "react")
 npm ci

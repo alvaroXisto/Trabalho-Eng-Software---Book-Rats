@@ -34,7 +34,7 @@ O grupo utilizou ferramentas de IA como **apoio** à produção de rascunhos, à
 ## 4. O que foi validado tecnicamente
 
 - **Código:** todos os arquivos passaram por execução real (`npm test`, `npm run lint`, `npm run build`).
-- **Comportamento:** o fluxo de cadastro e login foi exercitado por 39 verificações automatizadas (39/39) em 23/11/2026.
+- **Comportamento:** o fluxo de cadastro e login foi exercitado por 61 verificações automatizadas (61/61) em 30/11/2026, incluindo biblioteca, leitura, metas e feed.
 - **Documentação:** links relativos e caminhos de arquivos foram conferidos; Issues e commits citados existem no repositório.
 - **Coerência:** requisitos, modelos, arquitetura, padrões e testes apontam para os mesmos arquivos e decisões.
 
@@ -51,4 +51,4 @@ O grupo utilizou ferramentas de IA como **apoio** à produção de rascunhos, à
 | Data | Responsável | Ação |
 |---|---|---|
 | 23/11/2026 | Maike / Reginaldo | Consolidação do registro de uso de IA e revisão dos artefatos apoiados. |
-| 30/11/2026 (previsto) | Equipe | Revisão final antes da tag `versao-final`. O vídeo não será produzido por decisão do grupo. |
+| 30/11/2026 | Equipe | Revisão final, tag `versao-final`, slides atualizados e telas de produto concluídas. O vídeo será gravado manualmente pela equipe. |
