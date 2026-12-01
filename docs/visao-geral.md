@@ -1,6 +1,6 @@
 # Visão geral do produto — BookRats
 
-> **Criado na Sprint 1 e atualizado ao longo do projeto.** Última atualização: 23/11/2026 (Sprint 8).
+> **Criado na Sprint 1 e atualizado ao longo do projeto.** Última atualização: 30/11/2026 (complemento final).
 > Issue de origem: [#49 — BR-01 Definir problema, público e visão do produto](https://github.com/alvaroXisto/Trabalho-Eng-Software---Book-Rats/issues/49).
 
 ## 1. Problema escolhido
@@ -40,18 +40,20 @@ Leitores ávidos ou pessoas que desejam criar o hábito da leitura sofrem, no co
 ### Dentro do escopo
 
 - Cadastro e autenticação de usuário (HU-00 e HU-01).
+- Busca em catálogo local de 22 livros (HU-02).
 - Gerenciamento da estante pessoal (Quero ler, Lendo, Lidos) — HU-03.
-- Busca de livros em API externa (Google Books) e cadastro manual — HU-02 e HU-04.
-- Registro diário de páginas lidas e tempo dedicado — HU-05.
-- Metas por tempo, páginas ou porcentagem e ofensiva de leitura — HU-06.
-- Feed de postagens do grupo e reações — HU-07 e HU-08.
+- Registro de páginas lidas e minutos dedicados — HU-05.
+- Meta anual de livros com progresso — HU-06.
+- Feed de postagens e curtidas — HU-07 e HU-08.
+- Perfil com resumo de leitura.
 
 ### Fora do escopo (nesta versão)
 
-- Rede social aberta com feed público e curtidas entre usuários desconhecidos.
+- Rede social aberta com feed público e grupos fechados.
 - E-reader integrado para leitura de livros digitais diretamente no app.
 - Aplicativo móvel nativo (a solução é uma aplicação web responsiva).
-- Ranking e notificações em tempo real (trabalho futuro).
+- Ranking e notificações em tempo real.
+- Integração com Google Books, upload manual de PDF/EPUB, cronômetro e reações por emoji.
 
 ## 5. Restrições e premissas
 
@@ -80,3 +82,4 @@ Diferente de um CRUD genérico de livros ou de planilhas estáticas, a aplicaç�
 | Sprint 2 (14/09/2026) | Detalhamento de escopo e vínculo com RFs/HUs | Refinamento de requisitos | [#21](https://github.com/alvaroXisto/Trabalho-Eng-Software---Book-Rats/issues/21), [#22](https://github.com/alvaroXisto/Trabalho-Eng-Software---Book-Rats/issues/22) |
 | Sprint 6 (09/11/2026) | Restrição de escopo do MVP para autenticação e cadastro | Prazo e priorização de valor | [#52](https://github.com/alvaroXisto/Trabalho-Eng-Software---Book-Rats/issues/52) |
 | Sprint 8 (23/11/2026) | Consolidação do que foi efetivamente implementado e do que permanece no backlog | Fechamento técnico | [#53](https://github.com/alvaroXisto/Trabalho-Eng-Software---Book-Rats/issues/53) |
+| Complemento (30/11/2026) | Implementação de catálogo, biblioteca, leitura, meta anual, feed, perfil e 61 testes | Completar o MVP para a entrega final | Issues [#41](https://github.com/alvaroXisto/Trabalho-Eng-Software---Book-Rats/issues/41) a [#47](https://github.com/alvaroXisto/Trabalho-Eng-Software---Book-Rats/issues/47) |

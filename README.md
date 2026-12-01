@@ -13,7 +13,7 @@ Aplicação web de incentivo à leitura que transforma o hábito de ler em um ac
 | Repositório | https://github.com/alvaroXisto/Trabalho-Eng-Software---Book-Rats |
 | GitHub Project (backlog) | https://github.com/users/alvaroXisto/projects/2/views/1 |
 | Aplicação publicada | Não publicada — execução local documentada na seção 6 |
-| Vídeo final | Não será entregue (decisão do grupo em 23/11/2026) |
+| Vídeo final | Até 10 minutos, com documentação e demonstração do sistema — gravação manual da equipe (roteiro em [`roteiro-video.md`](docs/apresentacao/roteiro-video.md)) |
 | Slides | [`docs/apresentacao/BookRats-slides.pdf`](docs/apresentacao/BookRats-slides.pdf) (roteiro em [`roteiro-apresentacao.md`](docs/apresentacao/roteiro-apresentacao.md)) |
 
 ### Integrantes
@@ -22,7 +22,7 @@ Aplicação web de incentivo à leitura que transforma o hábito de ler em um ac
 |---|---|---|---|
 | Álvaro de Souza Xisto | [@alvaroXisto](https://github.com/alvaroXisto) | Requisitos | Visão do produto, HUs, modelagem, arquitetura, documentação |
 | Eduardo Cintra Costa | [@duds-gif](https://github.com/duds-gif) | Front-end | Tela de cadastro, paleta, componentes, integração |
-| Maike Gabriel Rosa | [@oMaike](https://github.com/oMaike) | Back-end | API Express, domínio/validação, Repository, `scrypt`, 39 testes, CI e documentação técnica |
+| Maike Gabriel Rosa | [@oMaike](https://github.com/oMaike) | Back-end | API Express, domínio/validação, Repository, `scrypt`, 61 testes, CI e documentação técnica |
 | Reginaldo Oliveira Fernandes | [@Reginald2022](https://github.com/Reginald2022) | Back-end | GitHub Project, backlog BR-01 a BR-37, milestones, critérios de aceitação |
 | Alexandre de Castro Nunes Borges Filho | [@aleks-ufla](https://github.com/aleks-ufla) | Back-end | Apoio ao front-end, revisão de artefatos e validação |
 
@@ -30,7 +30,7 @@ Aplicação web de incentivo à leitura que transforma o hábito de ler em um ac
 
 | Integrante | Outras contribuições |
 |---|---|
-| **Maike Gabriel Rosa** | Refatoração do backend em camadas (`domain`, `repositories`, `services`, `middlewares`); criação do validador de cadastro/login e de `ErroDeDominio`; aplicação do padrão Repository com injeção de dependência; hash de senha com `scrypt`; endpoint de login; suíte com 39 testes automatizados; configuração de CI (GitHub Actions); documentação de arquitetura, padrões, decisões, testes e consolidação das 8 sprints. |
+| **Maike Gabriel Rosa** | Refatoração do backend em camadas (`domain`, `repositories`, `services`, `middlewares`); criação do validador de cadastro/login e de `ErroDeDominio`; aplicação do padrão Repository com injeção de dependência; hash de senha com `scrypt`; endpoint de login; catálogo de livros, biblioteca, leituras, metas e feed; suíte com 61 testes automatizados; configuração de CI (GitHub Actions); documentação de arquitetura, padrões, decisões, testes e consolidação das 8 sprints. |
 | Álvaro de Souza Xisto | Levantamento e documentação de requisitos, HUs, visão do produto, modelagem, arquitetura e revisão geral dos artefatos. |
 | Eduardo Cintra Costa | Implementação das telas de cadastro e login, componentes reutilizáveis, paleta de cores e integração com a API. |
 | Reginaldo Oliveira Fernandes | Criação e manutenção do GitHub Project, backlog BR-01 a BR-37, milestones das 8 sprints, labels e critérios de aceitação. |
@@ -46,7 +46,7 @@ Aplicação web de incentivo à leitura que transforma o hábito de ler em um ac
 
 **Funcionalidades prioritárias:** compartilhar postagens, reagir a postagens e sistema de metas/recompensas.
 
-**Estado atual (MVP):** cadastro e login funcionando ponta a ponta, com validações no front e no back, senha protegida por `scrypt` e suíte de 39 testes. As demais funcionalidades estão modeladas e priorizadas no backlog futuro.
+**Estado atual (MVP):** cadastro, login, catálogo de livros com busca, biblioteca pessoal (Quero ler / Lendo / Lido), registro de leitura com páginas e minutos, metas anuais, feed de postagens e curtidas funcionando ponta a ponta. O backend usa validações centralizadas, senha protegida por `scrypt` e suíte de 61 testes. Persistência em banco, upload manual de PDF/EPUB, cronômetro e reações com emoji permanecem como evolução futura.
 
 ## 3. Tecnologias
 
@@ -133,6 +133,7 @@ O projeto é um **monorepo** com front-end e back-end separados. A estrutura equ
 | Uso de IA | [docs/uso-de-ia.md](docs/uso-de-ia.md) |
 | Autoavaliação | [rubrica/autoavaliacao-entregas.md](rubrica/autoavaliacao-entregas.md) |
 | Roteiro da apresentação | [docs/apresentacao/roteiro-apresentacao.md](docs/apresentacao/roteiro-apresentacao.md) |
+| Roteiro do vídeo (até 10 min) | [docs/apresentacao/roteiro-video.md](docs/apresentacao/roteiro-video.md) |
 
 ### Sprints
 
@@ -192,11 +193,15 @@ Variável (`.env`):
 
 ### 6.3 Fluxo de demonstração
 
+0. Opcional: com o backend em execução, rode `node scripts/seed-demo.mjs` para criar a conta `demo.bookrats@exemplo.com` / `Senha@123` e dados de exemplo.
 1. Abra `http://localhost:5173`.
 2. Clique em **Criar conta** e preencha nome, sobrenome, e-mail, senha com caractere especial e confirmação.
-3. Veja a mensagem de conta criada com status **não validado**.
-4. Clique em **Entrar** e autentique com o mesmo e-mail e senha.
-5. O Header passa a exibir “Olá, {nome}” e a opção **Sair**.
+3. Veja a mensagem de conta criada com status **não validado**; clique em **Fazer login**.
+4. Autentique com o mesmo e-mail e senha; o sistema abre o painel `/inicio`.
+5. Em **Explorar**, busque por título/autor e adicione livros à biblioteca.
+6. Em **Biblioteca**, altere o status e registre páginas/minutos lidos; o progresso é atualizado automaticamente.
+7. Em **Feed**, publique uma leitura e curta postagens; em **Metas**, defina a meta anual e acompanhe o progresso.
+8. Em **Perfil**, veja o resumo e encerre a sessão.
 
 ## 7. API
 
@@ -205,6 +210,18 @@ Variável (`.env`):
 | GET | `/api/health` | Verifica o serviço | 200 `{ "status": "ok" }` | — |
 | POST | `/api/usuarios` | Cadastra usuário (HU-01) | 201 com dados públicos | 400 validação; 409 e-mail duplicado |
 | POST | `/api/usuarios/login` | Autentica usuário (HU-00) | 200 com dados públicos | 400 validação; 401 credenciais |
+| GET | `/api/livros?q=&genero=` | Busca no catálogo local (HU-02) | 200 lista de livros | — |
+| GET | `/api/usuarios/:id/biblioteca` | Lista a biblioteca do usuário (HU-03) | 200 lista de itens | 404 usuário |
+| POST | `/api/usuarios/:id/biblioteca` | Adiciona livro (`livroId`, `status`) | 201 item | 404 livro; 409 duplicado |
+| PATCH | `/api/usuarios/:id/biblioteca/:itemId` | Atualiza status/página | 200 item | 400/404 |
+| DELETE | `/api/usuarios/:id/biblioteca/:itemId` | Remove livro | 200 `{ removido: true }` | 404 |
+| POST | `/api/usuarios/:id/biblioteca/:itemId/leituras` | Registra páginas/minutos (HU-05) | 201 item + sessão | 400/404 |
+| GET | `/api/usuarios/:id/estatisticas` | Totais de leitura | 200 estatísticas | 404 usuário |
+| GET | `/api/usuarios/:id/metas?ano=` | Consulta meta anual (HU-06) | 200 meta | 400/404 |
+| PUT | `/api/usuarios/:id/metas` | Define meta (`ano`, `quantidadeLivros`) | 200 meta | 400/404 |
+| GET | `/api/feed?usuarioId=` | Lista postagens (HU-07) | 200 posts | — |
+| POST | `/api/feed` | Publica leitura (`usuarioId`, `livroId`, `texto`) | 201 post | 400/404 |
+| POST | `/api/feed/:postId/curtidas` | Alterna curtida (`usuarioId`) | 200 contagem | 404 |
 
 ### Exemplo de cadastro
 
@@ -253,6 +270,14 @@ curl -X POST http://localhost:3000/api/usuarios \
 | `SENHA_NAO_CONFERE` | 400 | Confirmação diferente da senha |
 | `EMAIL_JA_CADASTRADO` | 409 | E-mail já existe |
 | `CREDENCIAIS_INVALIDAS` | 401 | E-mail ou senha incorretos |
+| `USUARIO_NAO_ENCONTRADO` | 404 | Usuário inexistente |
+| `LIVRO_NAO_ENCONTRADO` | 404 | Livro fora do catálogo |
+| `LIVRO_JA_NA_BIBLIOTECA` | 409 | Livro repetido na biblioteca |
+| `ITEM_NAO_ENCONTRADO` | 404 | Item fora da biblioteca do usuário |
+| `STATUS_INVALIDO` | 400 | Status diferente de `quero_ler`, `lendo` ou `lido` |
+| `LEITURA_INVALIDA` | 400 | Páginas/minutos inválidos |
+| `META_INVALIDA` | 400 | Meta fora do intervalo 1–1000 |
+| `POST_NAO_ENCONTRADO` | 404 | Publicação inexistente |
 | `JSON_INVALIDO` | 400 | Corpo malformado |
 | `ROTA_NAO_ENCONTRADA` | 404 | Rota inexistente |
 | `ERRO_INTERNO` | 500 | Falha inesperada |
@@ -260,7 +285,7 @@ curl -X POST http://localhost:3000/api/usuarios \
 ## 8. Testes e qualidade
 
 ```bash
-# Backend — 39 verificações
+# Backend — 61 verificações
 cd backend
 npm ci
 npm test
@@ -272,7 +297,7 @@ npm run lint
 npm run build
 ```
 
-**Situação em 23/11/2026:** 39 testes aprovados, 0 falhas; lint sem erros; build concluído. Detalhes em [docs/testes/evidencias-testes.md](docs/testes/evidencias-testes.md).
+**Situação em 30/11/2026:** 61 testes aprovados, 0 falhas; lint sem erros; build concluído. Detalhes em [docs/testes/evidencias-testes.md](docs/testes/evidencias-testes.md).
 
 O workflow [`.github/workflows/ci.yml`](.github/workflows/ci.yml) executa esses comandos em `push` e `pull_request` para `main`.
 
@@ -290,13 +315,15 @@ O grupo utilizou IA como apoio à redação, refatoração e testes, com revisã
 
 ## 11. Limitações conhecidas e pendências
 
-1. **Persistência em memória:** os usuários são perdidos ao reiniciar a API (BR-36).
+1. **Persistência em memória:** usuários, biblioteca, metas e feed são perdidos ao reiniciar a API (BR-36).
 2. **Sessão sem token:** o login valida credenciais, mas não emite JWT; a sessão do front é apenas estado de interface.
 3. **Sem verificação de e-mail:** o status `nao_validado` não bloqueia o login e nenhum e-mail é enviado.
 4. **Sem rate limiting** no login.
-5. **Funcionalidades de produto no backlog:** busca (BR-29), biblioteca (BR-30), cadastro manual (BR-31), leitura (BR-32), metas (BR-33), feed (BR-34) e postagem (BR-35).
-6. **Sem deploy público:** execução local documentada.
-7. **Slides e vídeo:** slides produzidos em PDF; o vídeo não será entregue por decisão do grupo (BR-37).
+5. **Busca em catálogo local:** a busca usa um catálogo de 22 livros, sem integração externa com Google Books; o cadastro manual de PDF/EPUB não foi implementado.
+6. **Registro de leitura simplificado:** informa páginas e minutos manualmente, sem cronômetro iniciar/pausar/encerrar.
+7. **Feed com curtidas:** reações por emoji e grupos fechados ainda não foram implementados.
+8. **Sem deploy público:** execução local documentada.
+9. **Slides e vídeo:** slides em PDF e vídeo de até 10 minutos com documentação e demonstração.
 
 ## 12. Publicação, tags e entrega final
 
@@ -335,8 +362,9 @@ Para cada sprint: link permanente da tag (`https://github.com/alvaroXisto/Trabal
 
 - [x] Slides em PDF em `docs/apresentacao/BookRats-slides.pdf`.
 - [x] Roteiro de demonstração em `docs/apresentacao/roteiro-apresentacao.md`.
-- [ ] Vídeo de 7 a 10 minutos — **não será entregue por decisão do grupo**.
-- [ ] Tag `versao-final` publicada.
+- [x] Roteiro do vídeo em `docs/apresentacao/roteiro-video.md`.
+- [ ] Vídeo de até 10 minutos com documentação e demonstração — gravação manual da equipe (o projeto gera os slides em PDF, não o vídeo).
+- [x] Tag `versao-final` publicada.
 - [ ] Links enviados no UFLA Virtual.
 
 ### 12.5 Fechar as issues concluídas
@@ -359,4 +387,4 @@ powershell -ExecutionPolicy Bypass -File scripts/fechar-issues.ps1
 | 6 | 09/11/2026 | Arquitetura e integração | Concluída |
 | 7 | 16/11/2026 | Testes e defeitos | Concluída |
 | 8 | 23/11/2026 | Consolidação, CI e evidências | Concluída |
-| Final | 30/11/2026 | Slides, roteiro e tag `versao-final` (vídeo não entregue por decisão do grupo) | Pendente |
+| Final | 30/11/2026 | Funcionalidades completas, slides, roteiro, vídeo de até 10 min e tag `versao-final` | Em finalização |

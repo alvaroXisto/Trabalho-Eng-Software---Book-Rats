@@ -21,7 +21,7 @@ flowchart LR
   Visitante[Visitante]
   Usuario[Usuário autenticado]
   Sistema[["BookRats<br/>(aplicação web)"]]
-  GoogleBooks[["Google Books API<br/>(backlog futuro)"]]
+  GoogleBooks[["Google Books API<br/>(evolução futura)"]]
   GitHub[["GitHub<br/>repositório, Project e Actions"]]
 
   Visitante -->|acessa cadastro e login| Sistema
@@ -30,7 +30,7 @@ flowchart LR
   Sistema -.->|versionamento e CI| GitHub
 ```
 
-**Observações:** a integração com a API de livros (HU-02) ainda não foi implementada. O GitHub é usado como repositório, backlog (Project) e execução de CI.
+**Observações:** no MVP, a busca de livros (HU-02) usa um catálogo local de 22 obras; a integração com Google Books permanece como evolução futura. O GitHub é usado como repositório, backlog (Project) e execução de CI.
 
 ## 3. Diagrama de contêineres
 
@@ -46,7 +46,7 @@ flowchart TB
 
   subgraph Servidor[Servidor de aplicação]
     API["API Node.js 20+ / Express 4<br/>backend/"]
-    Memoria[("Repositório em memória<br/>InMemoryUsuariosRepository")]
+    Memoria[("Repositórios em memória<br/>usuários, biblioteca, metas e feed")]
     API --> Memoria
   end
 
@@ -54,7 +54,7 @@ flowchart TB
     Actions["GitHub Actions<br/>.github/workflows/ci.yml"]
   end
 
-  SPA -->|"HTTP/JSON<br/>POST /api/usuarios<br/>POST /api/usuarios/login<br/>GET /api/health"| API
+  SPA -->|"HTTP/JSON<br/>/api/usuarios<br/>/api/livros<br/>/api/usuarios/:id/biblioteca<br/>/api/usuarios/:id/metas<br/>/api/feed"| API
   Actions -.->|"npm ci + npm test + lint + build"| API
   Actions -.->|"lint + build"| SPA
 ```
@@ -179,18 +179,18 @@ Acesse `http://localhost:5173`. A API responde em `http://localhost:3000` e o CO
 
 O workflow `.github/workflows/ci.yml` executa:
 
-1. **Backend:** `npm ci` e `npm test` (39 verificações).
+1. **Backend:** `npm ci` e `npm test` (61 verificações).
 2. **Frontend:** `npm ci`, `npm run lint` e `npm run build`.
 
 Gatilhos: `push` e `pull_request` para `main`. Não há deploy automatizado nesta versão.
 
 ## 9. Limitações arquiteturais conhecidas
 
-- **Persistência volátil:** reiniciar a API apaga os usuários cadastrados (repositório em memória).
+- **Persistência volátil:** reiniciar a API apaga usuários, biblioteca, metas e feed (repositórios em memória).
 - **Ausência de autenticação stateless:** o login valida credenciais, mas não emite token/JWT; a “sessão” do front é apenas estado de interface em `sessionStorage`.
 - **Sem verificação de e-mail:** o status `nao_validado` não bloqueia o login no MVP.
 - **Sem rate limiting:** não há proteção contra força bruta nesta versão (trabalho futuro).
-- **Funcionalidades de produto pendentes:** busca, biblioteca, leitura, metas, feed e postagens estão modeladas, mas não implementadas.
+- **Refinamentos de produto pendentes:** busca externa, upload manual, cronômetro, metas por tempo/páginas/porcentagem, ofensiva e reações por emoji. Busca local, biblioteca, registro de leitura, meta anual, feed e postagens estão implementados.
 - **Sem observabilidade estruturada:** logs apenas no console.
 
 ## 10. Rastreabilidade para diretórios reais
@@ -199,7 +199,8 @@ Gatilhos: `push` e `pull_request` para `main`. Não há deploy automatizado nest
 |---|---|
 | SPA React | [`react/src`](../../react/src) |
 | Rotas do SPA | [`react/src/routes/AppRoutes.jsx`](../../react/src/routes/AppRoutes.jsx) |
-| Serviço de API | [`react/src/services/authService.js`](../../react/src/services/authService.js) |
+| Serviços de API | [`react/src/services`](../../react/src/services) |
+| Catálogo local | [`backend/src/data/livros.catalogo.js`](../../backend/src/data/livros.catalogo.js) |
 | API Express | [`backend/src/app.js`](../../backend/src/app.js) |
 | Rotas | [`backend/src/routes`](../../backend/src/routes) |
 | Controllers | [`backend/src/controllers`](../../backend/src/controllers) |

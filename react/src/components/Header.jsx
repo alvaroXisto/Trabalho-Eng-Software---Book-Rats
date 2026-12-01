@@ -1,55 +1,82 @@
-import { Link, useNavigate } from 'react-router-dom'
+import { useState } from 'react'
+import { Link, NavLink, useNavigate } from 'react-router-dom'
 import iconeHome from '../assets/home-icon.png'
 import { encerrarSessao, obterSessao } from '../services/sessionService.js'
 
-export default function Header({ onSessaoAlterada }) {
+const LINKS = [
+  { para: '/inicio', rotulo: 'Início' },
+  { para: '/explorar', rotulo: 'Explorar' },
+  { para: '/biblioteca', rotulo: 'Biblioteca' },
+  { para: '/feed', rotulo: 'Feed' },
+  { para: '/metas', rotulo: 'Metas' },
+]
+
+function classeLink({ isActive }) {
+  return `rounded-full px-3 py-1.5 text-sm font-semibold transition-colors ${
+    isActive
+      ? 'bg-sage/15 text-sky'
+      : 'text-sage hover:bg-sage/10 hover:text-sky'
+  }`
+}
+
+export default function Header() {
   const navigate = useNavigate()
-  const sessao = obterSessao()
+  const [sessao, setSessao] = useState(() => obterSessao())
 
   function sair() {
     encerrarSessao()
-    onSessaoAlterada?.()
+    setSessao(null)
     navigate('/')
   }
 
   return (
     <header className="bg-charcoal">
-      <div className="mx-auto flex max-w-5xl items-center justify-between px-6 py-4">
-        <Link to="/" className="text-lg font-bold tracking-tight text-sage">
-          <img src={iconeHome} alt="Book Rats" className="h-15 w-15" />
+      <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-2 px-4 py-3 md:px-6">
+        <Link to={sessao ? '/inicio' : '/'} className="shrink-0">
+          <img src={iconeHome} alt="Book Rats" className="h-12 w-12 md:h-14 md:w-14" />
         </Link>
-        <nav className="flex items-center gap-2">
-          {sessao ? (
-            <>
-              <span className="px-4 py-2 text-sm font-semibold text-sky">
-                Olá, {sessao.nome}
-              </span>
+
+        {sessao ? (
+          <>
+            <nav className="order-3 flex w-full flex-wrap items-center gap-1 md:order-2 md:w-auto">
+              {LINKS.map((link) => (
+                <NavLink key={link.para} to={link.para} className={classeLink}>
+                  {link.rotulo}
+                </NavLink>
+              ))}
+            </nav>
+            <div className="order-2 flex items-center gap-1 md:order-3">
+              <Link
+                to="/perfil"
+                className="rounded-full px-3 py-1.5 text-sm font-semibold text-sage transition-colors hover:text-sky"
+              >
+                {sessao.nome}
+              </Link>
               <button
                 type="button"
                 onClick={sair}
-                className="px-4 py-2 text-lg font-bold text-sage transition-colors hover:text-sky"
+                className="rounded-full border border-sage/25 px-3 py-1.5 text-sm font-semibold text-sage transition-colors hover:border-sky hover:text-sky"
               >
                 Sair
               </button>
-            </>
-          ) : (
-            <>
-              <Link
-                to="/cadastro"
-                className="px-4 py-2 text-lg font-bold text-sage transition-colors hover:text-sky"
-              >
-                Criar conta
-              </Link>
-
-              <Link
-                to="/login"
-                className="px-4 py-2 text-lg font-bold text-sage transition-colors hover:text-sky"
-              >
-                Entrar
-              </Link>
-            </>
-          )}
-        </nav>
+            </div>
+          </>
+        ) : (
+          <nav className="flex items-center gap-2">
+            <Link
+              to="/cadastro"
+              className="px-3 py-2 text-base font-bold text-sage transition-colors hover:text-sky"
+            >
+              Criar conta
+            </Link>
+            <Link
+              to="/login"
+              className="rounded-full border border-sage/25 px-3 py-2 text-base font-bold text-sage transition-colors hover:border-sky hover:text-sky"
+            >
+              Entrar
+            </Link>
+          </nav>
+        )}
       </div>
     </header>
   )

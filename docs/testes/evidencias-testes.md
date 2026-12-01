@@ -1,18 +1,18 @@
 # Evidências de testes — BookRats
 
 > Sprint 8. Issue: [#53 — BR-24 Consolidar evidências de testes, uso de IA e autoavaliação](https://github.com/alvaroXisto/Trabalho-Eng-Software---Book-Rats/issues/53).
-> Execução de referência: **23/11/2026**, ambiente local (Windows 11, Node.js 24.19.0, npm 11.17.0).
+> Execuções de referência: **23/11/2026** (autenticação) e **30/11/2026** (biblioteca, leitura, metas e feed), ambiente local (Windows 11, Node.js 24.19.0, npm 11.17.0).
 
 ## 1. Resumo da execução
 
 | Métrica | Resultado |
 |---|---|
-| Arquivos de teste | 6 |
-| Verificações automatizadas | **39** |
-| Aprovadas | **39** |
+| Arquivos de teste | 10 |
+| Verificações automatizadas | **61** |
+| Aprovadas | **61** |
 | Reprovadas | **0** |
 | Canceladas/puladas | 0 |
-| Duração total | ~1,38 s |
+| Duração total | ~5,24 s |
 | Lint do front-end | Sem erros |
 | Build de produção do front-end | Concluído com sucesso |
 | Defeitos corrigidos | 7 (DEF-01 a DEF-07) |
@@ -28,10 +28,14 @@
 | `backend/test/usuarios.service.test.js` | Casos de uso e repositório injetado | 7 | ✅ |
 | `backend/test/usuarios.controller.test.js` | Tradução HTTP e propagação de erros | 3 | ✅ |
 | `backend/test/api.test.js` | Integração HTTP ponta a ponta | 10 | ✅ |
+| `backend/test/biblioteca.service.test.js` | Biblioteca, progresso e estatísticas (RF-04, RF-06) | 8 | ✅ |
+| `backend/test/metas.service.test.js` | Meta anual e progresso (RF-07) | 4 | ✅ |
+| `backend/test/feed.service.test.js` | Postagens e curtidas (RF-08, RF-09) | 4 | ✅ |
+| `backend/test/api.dados.test.js` | Integração HTTP das novas rotas | 6 | ✅ |
 
 ## 2. Comandos e saída
 
-### 2.1 Backend — `npm test`
+### 2.1 Backend — execução histórica de 23/11 (39 testes)
 
 ```text
 > bookrats-backend@0.1.0 test
@@ -89,6 +93,41 @@
 
 **Tempos de cadastro/login:** as operações com `scrypt` ficaram entre ~65 ms e ~155 ms, abaixo do limite de 500 ms definido em RNF-06.
 
+### 2.1.1 Complemento de 30/11 — 61 testes
+
+```text
+> bookrats-backend@0.1.0 test
+> node --test
+
+✔ CT-30: adiciona livro na biblioteca com status inicial
+✔ CT-31: impede adicionar o mesmo livro duas vezes
+✔ CT-32: rejeita livro inexistente
+✔ CT-33: atualiza status para lido e conclui o livro
+✔ CT-34: registra leitura parcial e move para lendo
+✔ CT-35: conclui automaticamente ao atingir o total de páginas
+✔ CT-36: calcula estatísticas da biblioteca
+✔ CT-37: remove livro da biblioteca
+✔ CT-38: retorna meta anual não definida
+✔ CT-39: define e atualiza a meta anual
+✔ CT-40: progresso da meta considera livros concluídos no ano
+✔ CT-41: rejeita meta inválida
+✔ CT-42: cria publicação no feed
+✔ CT-43: rejeita publicação sem texto
+✔ CT-44: alterna curtida de um usuário
+✔ CT-45: lista feed com indicação de curtida do usuário
+✔ CT-46: GET /api/livros retorna catálogo e aceita busca
+✔ CT-47: adiciona e lista livro na biblioteca
+✔ CT-48: registra leitura e devolve estatísticas
+✔ CT-49: define e consulta meta anual
+✔ CT-50: cria postagem e curte no feed
+✔ CT-51: usuário inexistente retorna 404
+
+ℹ tests 61
+ℹ pass 61
+ℹ fail 0
+ℹ duration_ms 5239.164
+```
+
 ### 2.2 Front-end — `npm run lint`
 
 ```text
@@ -105,19 +144,19 @@ Sem erros.
 > vite build
 
 vite v8.3.0 building client environment for production...
-✓ 37 modules transformed.
+✓ 59 modules transformed.
 dist/index.html                                0.47 kB │ gzip:   0.30 kB
 dist/assets/home-icon-d70aq2dF.png            35.21 kB
 dist/assets/livroopacoinicial-spQw_Dst.avif   60.16 kB
 dist/assets/livrocriarconta-DrNmbEPQ.avif     69.86 kB
-dist/assets/index-8O8RJ38i.css                15.25 kB │ gzip:   3.92 kB
-dist/assets/index-Dldry4_q.js                270.68 kB │ gzip:  85.42 kB
-✓ built in 481ms
+dist/assets/index-qE1G-lOR.css                26.35 kB │ gzip:   5.50 kB
+dist/assets/index-C42v48A1.js                305.04 kB │ gzip:  92.58 kB
+✓ built in 707ms
 ```
 
 ### 2.4 CI
 
-O workflow [`.github/workflows/ci.yml`](../../.github/workflows/ci.yml) executa os mesmos comandos em `push`/`pull_request`. A primeira execução será registrada na aba **Actions** após o push desta entrega.
+O workflow [`.github/workflows/ci.yml`](../../.github/workflows/ci.yml) executa os mesmos comandos em `push`/`pull_request`; as execuções ficam registradas na aba **Actions**.
 
 ## 3. Defeitos encontrados e correções
 
@@ -139,33 +178,33 @@ O workflow [`.github/workflows/ci.yml`](../../.github/workflows/ci.yml) executa 
 |---|---|---|
 | RF-01 Cadastro | ✅ Atendido | Endpoint + tela + validações; CT-01 a CT-05, CT-18, CT-21, CT-22. |
 | RF-02 Login | 🟡 Parcial | Credenciais validadas (CT-14 a CT-16, CT-27, CT-28), mas sem token/JWT ou sessão segura. |
-| RF-03 Buscar livro | ❌ Não atendido | Backlog futuro (BR-29). |
-| RF-04 Biblioteca | ❌ Não atendido | Backlog futuro (BR-30). |
-| RF-05 Cadastro manual | ❌ Não atendido | Backlog futuro (BR-31). |
-| RF-06 Leitura | ❌ Não atendido | Backlog futuro (BR-32). |
-| RF-07 Metas | ❌ Não atendido | Backlog futuro (BR-33). |
-| RF-08 Feed | ❌ Não atendido | Backlog futuro (BR-34). |
-| RF-09 Postagem | ❌ Não atendido | Backlog futuro (BR-35). |
+| RF-03 Buscar livro | ✅ Atendido no MVP | Catálogo local com busca (`GET /api/livros?q=`); CT-46. |
+| RF-04 Biblioteca | ✅ Atendido | Adicionar, listar, mover e remover; CT-30 a CT-33, CT-37, CT-47. |
+| RF-05 Cadastro manual | ❌ Não atendido | Upload de PDF/EPUB permanece como evolução (BR-31). |
+| RF-06 Leitura | 🟡 Parcial | Registro de páginas/minutos e conclusão automática; CT-34, CT-35, CT-48. Sem cronômetro. |
+| RF-07 Metas | 🟡 Parcial | Meta anual de livros e progresso; CT-38 a CT-40, CT-49. Sem metas por tempo/páginas/porcentagem. |
+| RF-08 Feed | 🟡 Parcial | Feed com autor, livro e curtidas; CT-42 a CT-45, CT-50. Sem emojis. |
+| RF-09 Postagem | ✅ Atendido no MVP | Publicação com livro da biblioteca e legenda de até 280 caracteres; CT-42, CT-50. |
 | RF-10 Validação | ✅ Atendido | Validador + erros padronizados; CT-01, CT-02, CT-08 a CT-13, CT-19, CT-23 a CT-26. |
 | RNF-01 Manutenibilidade | ✅ Atendido | Camadas e domínio isolado; revisão + testes. |
 | RNF-02 Segurança de senha | ✅ Atendido | `scrypt` + salt + `timingSafeEqual`; CT-04, CT-07, CT-16, CT-28. |
 | RNF-03 Usabilidade | 🟡 Parcial | Validação por campo e layout responsivo; testes manuais pendentes de captura. |
-| RNF-04 Testabilidade | ✅ Atendido | 39 verificações + CI configurado. |
+| RNF-04 Testabilidade | ✅ Atendido | 61 verificações + CI configurado. |
 | RNF-05 Portabilidade | ✅ Atendido | `.env.example` nos dois projetos e README. |
 | RNF-06 Desempenho | ✅ Atendido (local) | Operações entre 65 ms e 155 ms. |
 | RNF-07 Disponibilidade | ✅ Atendido | `GET /api/health` e tratamento de erros. |
 
-**Resumo:** 7 requisitos atendidos, 2 parciais, 7 não atendidos (backlog futuro). Nenhum requisito obrigatório da entrega atual ficou sem evidência.
+**Resumo:** 10 requisitos atendidos, 3 parciais, 1 não atendido (upload manual). Nenhum requisito obrigatório da entrega atual ficou sem evidência.
 
 ## 5. Limitações conhecidas e trabalhos futuros
 
-1. **Persistência em memória:** os usuários são perdidos ao reiniciar a API. Próximo passo: implementar `PostgresUsuariosRepository` (BR-36 / [#48](https://github.com/alvaroXisto/Trabalho-Eng-Software---Book-Rats/issues/48)).
+1. **Persistência em memória:** usuários, biblioteca, metas e feed são perdidos ao reiniciar a API. Próximo passo: implementar repositórios de banco (BR-36 / [#48](https://github.com/alvaroXisto/Trabalho-Eng-Software---Book-Rats/issues/48)).
 2. **Sessão sem token:** o login valida credenciais, mas não emite JWT. O `sessionStorage` guarda apenas dados de interface. Próximo passo: JWT + refresh token e proteção de rotas.
 3. **Sem verificação de e-mail:** o status `nao_validado` não bloqueia o login e nenhum e-mail é enviado.
 4. **Sem rate limiting:** o endpoint de login não possui proteção contra força bruta.
-5. **Funcionalidades de produto:** busca, biblioteca, leitura, metas e feed estão modeladas e priorizadas no backlog, mas não implementadas.
+5. **Refinamentos de produto:** busca externa (Google Books), upload manual, cronômetro, metas por tempo/páginas/porcentagem, ofensiva e reações por emoji permanecem como evolução.
 6. **Sem deploy público:** execução local documentada; o link da aplicação será incluído se houver publicação até 30/11.
-7. **Slides e vídeo:** slides produzidos em `docs/apresentacao/BookRats-slides.pdf`; o vídeo não será entregue por decisão do grupo (BR-37 / [#54](https://github.com/alvaroXisto/Trabalho-Eng-Software---Book-Rats/issues/54)).
+7. **Slides e vídeo:** slides em `docs/apresentacao/BookRats-slides.pdf` e vídeo de até 10 minutos com documentação e demonstração, conforme `docs/apresentacao/roteiro-video.md` (BR-37 / [#54](https://github.com/alvaroXisto/Trabalho-Eng-Software---Book-Rats/issues/54)).
 
 ## 6. Síntese da evolução das oito sprints
 
@@ -179,6 +218,7 @@ O workflow [`.github/workflows/ci.yml`](../../.github/workflows/ci.yml) executa 
 | 6 | Arquitetura | Integração front/API e configuração por ambiente | ✅ |
 | 7 | Plano de testes | Suíte automatizada + correção de 7 defeitos | ✅ |
 | 8 | Evidências e fechamento | CI, 39 testes verdes, documentação consolidada | ✅ |
+| Final | Funcionalidades completas | Biblioteca, leitura, metas, feed e 61 testes verdes | ✅ |
 
 ## 7. Reprodutibilidade
 

@@ -2,19 +2,19 @@
 
 > Fontes originais em PDF nesta pasta. Este arquivo consolida a leitura feita pelo grupo e o vínculo com requisitos e issues.
 > Issue de origem: [#21 — BR-05 Redigir histórias de usuário HU 00 a HU 08](https://github.com/alvaroXisto/Trabalho-Eng-Software---Book-Rats/issues/21).
-> Última atualização: 23/11/2026.
+> Última atualização: 30/11/2026.
 
 | HU | Título | RF | Issue de implementação | Situação no MVP |
 |---|---|---|---|---|
 | HU-00 | Login | RF-02 | [#40](https://github.com/alvaroXisto/Trabalho-Eng-Software---Book-Rats/issues/40) | Implementado (sem token) |
 | HU-01 | Cadastrar usuário | RF-01 | [#23](https://github.com/alvaroXisto/Trabalho-Eng-Software---Book-Rats/issues/23), [#24](https://github.com/alvaroXisto/Trabalho-Eng-Software---Book-Rats/issues/24) | Implementado |
-| HU-02 | Buscar livro | RF-03 | [#41](https://github.com/alvaroXisto/Trabalho-Eng-Software---Book-Rats/issues/41) | Planejado |
-| HU-03 | Biblioteca | RF-04 | [#42](https://github.com/alvaroXisto/Trabalho-Eng-Software---Book-Rats/issues/42) | Planejado |
-| HU-04 | Cadastrar livro manualmente | RF-05 | [#43](https://github.com/alvaroXisto/Trabalho-Eng-Software---Book-Rats/issues/43) | Planejado |
-| HU-05 | Leitura (cronômetro) | RF-06 | [#44](https://github.com/alvaroXisto/Trabalho-Eng-Software---Book-Rats/issues/44) | Planejado |
-| HU-06 | Metas | RF-07 | [#45](https://github.com/alvaroXisto/Trabalho-Eng-Software---Book-Rats/issues/45) | Planejado |
-| HU-07 | Feed | RF-08 | [#46](https://github.com/alvaroXisto/Trabalho-Eng-Software---Book-Rats/issues/46) | Planejado |
-| HU-08 | Postagem | RF-09 | [#47](https://github.com/alvaroXisto/Trabalho-Eng-Software---Book-Rats/issues/47) | Planejado |
+| HU-02 | Buscar livro | RF-03 | [#41](https://github.com/alvaroXisto/Trabalho-Eng-Software---Book-Rats/issues/41) | Implementado (catálogo local) |
+| HU-03 | Biblioteca | RF-04 | [#42](https://github.com/alvaroXisto/Trabalho-Eng-Software---Book-Rats/issues/42) | Implementado |
+| HU-04 | Cadastrar livro manualmente | RF-05 | [#43](https://github.com/alvaroXisto/Trabalho-Eng-Software---Book-Rats/issues/43) | Não implementado |
+| HU-05 | Leitura (cronômetro) | RF-06 | [#44](https://github.com/alvaroXisto/Trabalho-Eng-Software---Book-Rats/issues/44) | Implementado parcialmente (registro manual) |
+| HU-06 | Metas | RF-07 | [#45](https://github.com/alvaroXisto/Trabalho-Eng-Software---Book-Rats/issues/45) | Implementado parcialmente (meta anual) |
+| HU-07 | Feed | RF-08 | [#46](https://github.com/alvaroXisto/Trabalho-Eng-Software---Book-Rats/issues/46) | Implementado parcialmente (curtidas) |
+| HU-08 | Postagem | RF-09 | [#47](https://github.com/alvaroXisto/Trabalho-Eng-Software---Book-Rats/issues/47) | Implementado |
 
 ---
 

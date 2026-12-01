@@ -1,7 +1,7 @@
 # Plano de testes — BookRats
 
 > Sprint 7. Issue: [#30 — BR-17 Elaborar o plano de testes com matriz de rastreabilidade](https://github.com/alvaroXisto/Trabalho-Eng-Software---Book-Rats/issues/30).
-> Execução consolidada em `docs/testes/evidencias-testes.md`. Última atualização: 23/11/2026.
+> Execução consolidada em `docs/testes/evidencias-testes.md`. Última atualização: 30/11/2026.
 
 ## 1. Escopo
 
@@ -10,15 +10,19 @@
 - Fluxo de **cadastro de usuário** (HU-01 / RF-01): validação, unicidade de e-mail, hash de senha e persistência.
 - Fluxo de **login** (HU-00 / RF-02): validação de credenciais, mensagens genéricas e resposta 200/401.
 - **Validação e consistência de dados** (RF-10): regras de nome, sobrenome, e-mail, senha e confirmação.
+- **Catálogo e biblioteca** (HU-02/HU-03): busca, inclusão, mudança de status, remoção e progresso.
+- **Registro de leitura** (HU-05): páginas/minutos, atualização de progresso e conclusão automática.
+- **Metas** (HU-06): meta anual, progresso e restantes.
+- **Feed e postagens** (HU-07/HU-08): criação, listagem e curtidas.
 - **API HTTP**: health check, códigos de status, formato de erro e rota inexistente.
-- **Interface**: validação local do cadastro/login, navegação e build de produção.
+- **Interface**: validação local, navegação autenticada, rotas protegidas e build de produção.
 
 ### 1.2 Fora de escopo
 
 - Testes de carga e estresse.
 - Testes de penetração e análise de vulnerabilidades além do fluxo de senha.
 - Testes em dispositivos móveis físicos e navegadores antigos.
-- Funcionalidades ainda não implementadas (busca, biblioteca, leitura, metas, feed, postagem).
+- Upload manual de PDF/EPUB, integração com Google Books, cronômetro e reações por emoji (evolução futura).
 
 ## 2. Objetivos
 
@@ -52,7 +56,7 @@
 
 ## 5. Casos de teste
 
-> **Legenda:** CT = caso de teste. Os casos CT-01 a CT-19 são automatizados no backend; CT-20 a CT-29 são de integração HTTP. A execução está em `evidencias-testes.md`.
+> **Legenda:** CT = caso de teste. Os casos CT-01 a CT-19 são automatizados no backend; CT-20 a CT-29 são de integração HTTP; CT-30 a CT-51 cobrem biblioteca, leitura, metas e feed. A execução está em `evidencias-testes.md`.
 
 | ID | Requisito | Pré-condição | Passos e dados | Resultado esperado | Nível |
 |---|---|---|---|---|---|
@@ -86,7 +90,17 @@
 | CT-28 | RF-02 | Usuário cadastrado | `POST /api/usuarios/login` com senha errada. | `401 CREDENCIAIS_INVALIDAS`. | Integração HTTP |
 | CT-29 | RNF-07 | API pronta | `GET /api/inexistente`. | `404 ROTA_NAO_ENCONTRADA`. | Integração HTTP |
 
-### 5.1 Casos manuais complementares
+### 5.1 Casos automatizados do complemento (CT-30 a CT-51)
+
+| Faixa | Requisito | Cobertura | Arquivo |
+|---|---|---|---|
+| CT-30 a CT-33, CT-37 | RF-04 | Inclusão, duplicidade, livro inexistente, status lido e remoção | `biblioteca.service.test.js` |
+| CT-34 a CT-36 | RF-06 | Leitura parcial, conclusão automática e estatísticas | `biblioteca.service.test.js` |
+| CT-38 a CT-41 | RF-07 | Meta inexistente, definição, progresso e validação | `metas.service.test.js` |
+| CT-42 a CT-45 | RF-08/RF-09 | Criação, validação, curtida e listagem do feed | `feed.service.test.js` |
+| CT-46 a CT-51 | RF-03/RF-04/RF-06/RF-07/RF-08/RF-09 | Integração HTTP das novas rotas | `api.dados.test.js` |
+
+### 5.2 Casos manuais complementares
 
 | ID | Requisito | Passos | Resultado esperado |
 |---|---|---|---|
@@ -95,8 +109,13 @@
 | CT-M03 | RF-01 | Cadastrar e-mail já existente pela interface. | Mensagem “Já existe um usuário com o e-mail informado.”. |
 | CT-M04 | DEF-07 | Concluir cadastro válido. | Mensagem informa status “não validado” e que o e-mail não é enviado nesta versão. |
 | CT-M05 | DEF-06 | Clicar em “Entrar” no Header. | Rota `/login` abre a tela de login. |
-| CT-M06 | RF-02 | Logar com credenciais corretas. | Mensagem de sucesso e Header exibindo “Olá, {nome}”. |
+| CT-M06 | RF-02 | Logar com credenciais corretas. | Redirecionamento para `/inicio` e Header exibindo “Olá, {nome}”. |
 | CT-M07 | RNF-05 | Parar o backend e tentar cadastrar. | Mensagem de erro de conexão, sem quebrar a tela. |
+| CT-M08 | RF-03/RF-04 | Buscar “orwell” e adicionar um livro. | Dois resultados e livro na biblioteca. |
+| CT-M09 | RF-04/RF-06 | Mudar status e registrar 30 páginas/20 minutos. | Progresso atualizado e sessão contabilizada. |
+| CT-M10 | RF-07 | Definir meta de 12 livros. | Percentual e restantes recalculados. |
+| CT-M11 | RF-08/RF-09 | Publicar leitura e curtir a postagem. | Post exibido no feed com contagem de curtidas. |
+| CT-M12 | RNF-03 | Abrir rotas internas sem sessão. | Redirecionamento para `/login`. |
 
 ## 6. Matriz de rastreabilidade requisitos × testes
 
@@ -104,7 +123,13 @@
 |---|---|
 | RF-01 | CT-01, CT-02, CT-03, CT-05, CT-18, CT-21, CT-22, CT-M02, CT-M03 |
 | RF-02 | CT-06, CT-14, CT-15, CT-16, CT-17, CT-27, CT-28, CT-M06 |
-| RF-03 a RF-09 | Não implementados nesta versão (backlog futuro). |
+| RF-03 | CT-46, CT-M08 |
+| RF-04 | CT-30 a CT-33, CT-37, CT-47, CT-M08, CT-M09 |
+| RF-05 | Não implementado (upload manual). |
+| RF-06 | CT-34 a CT-36, CT-48, CT-M09 |
+| RF-07 | CT-38 a CT-41, CT-49, CT-M10 |
+| RF-08 | CT-42 a CT-45, CT-50, CT-M11 |
+| RF-09 | CT-42, CT-50, CT-M11 |
 | RF-10 | CT-01, CT-02, CT-08 a CT-13, CT-19, CT-23 a CT-26 |
 | RNF-01 | CT-03, CT-14, CT-17, CT-18, CT-19 |
 | RNF-02 | CT-04, CT-07, CT-16, CT-28 |
@@ -121,7 +146,7 @@
 1. `cd backend && npm test` termina com 0 falhas.
 2. `cd react && npm run lint` termina sem erros.
 3. `cd react && npm run build` conclui com sucesso.
-4. Todos os casos CT-01 a CT-29 executam conforme o resultado esperado.
+4. Todos os casos CT-01 a CT-51 executam conforme o resultado esperado.
 5. Nenhum defeito crítico ou alto permanece aberto (DEF-01 a DEF-07 corrigidos).
 6. O pipeline de CI fica verde no push.
 

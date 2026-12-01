@@ -100,22 +100,22 @@ Critérios de desempate: (a) dependência entre itens; (b) risco técnico; (c) v
 | BR-24 | [#53](https://github.com/alvaroXisto/Trabalho-Eng-Software---Book-Rats/issues/53) | Consolidar evidências de testes, uso de IA e autoavaliação | Alta | Entregue — `docs/testes/evidencias-testes.md`, `docs/uso-de-ia.md`, `rubrica/` |
 | BR-25 | [#37](https://github.com/alvaroXisto/Trabalho-Eng-Software---Book-Rats/issues/37) | Configurar CI (GitHub Actions) para executar os testes | Média | Entregue — `.github/workflows/ci.yml` |
 
-### 4.9 Backlog futuro (não implementado nesta versão)
+### 4.9 Backlog de evolução (implementado no MVP ou pendente)
 
 | ID | Issue | Item | Prioridade | Situação |
 |---|---|---|---|---|
 | BR-28 | [#40](https://github.com/alvaroXisto/Trabalho-Eng-Software---Book-Rats/issues/40) | HU-00: login de usuário (backend + sessão real) | Alta | MVP entregue; token/JWT pendente |
-| BR-29 | [#41](https://github.com/alvaroXisto/Trabalho-Eng-Software---Book-Rats/issues/41) | HU-02: buscar livros em API externa | Média | A fazer |
-| BR-30 | [#42](https://github.com/alvaroXisto/Trabalho-Eng-Software---Book-Rats/issues/42) | HU-03: organizar biblioteca | Alta | A fazer |
-| BR-31 | [#43](https://github.com/alvaroXisto/Trabalho-Eng-Software---Book-Rats/issues/43) | HU-04: cadastrar livro manualmente (.pdf, .epub) | Baixa | A fazer |
-| BR-32 | [#44](https://github.com/alvaroXisto/Trabalho-Eng-Software---Book-Rats/issues/44) | HU-05: cronometrar leitura e registrar páginas | Alta | A fazer |
-| BR-33 | [#45](https://github.com/alvaroXisto/Trabalho-Eng-Software---Book-Rats/issues/45) | HU-06: definir e visualizar metas e ofensiva | Média | A fazer |
-| BR-34 | [#46](https://github.com/alvaroXisto/Trabalho-Eng-Software---Book-Rats/issues/46) | HU-07: feed de postagens com reações | Média | A fazer |
-| BR-35 | [#47](https://github.com/alvaroXisto/Trabalho-Eng-Software---Book-Rats/issues/47) | HU-08: publicar postagem de leitura | Alta | A fazer |
+| BR-29 | [#41](https://github.com/alvaroXisto/Trabalho-Eng-Software---Book-Rats/issues/41) | HU-02: buscar livros (catálogo local) | Média | Entregue no MVP — API externa fica como evolução |
+| BR-30 | [#42](https://github.com/alvaroXisto/Trabalho-Eng-Software---Book-Rats/issues/42) | HU-03: organizar biblioteca | Alta | Entregue |
+| BR-31 | [#43](https://github.com/alvaroXisto/Trabalho-Eng-Software---Book-Rats/issues/43) | HU-04: cadastrar livro manualmente (.pdf, .epub) | Baixa | Não implementado |
+| BR-32 | [#44](https://github.com/alvaroXisto/Trabalho-Eng-Software---Book-Rats/issues/44) | HU-05: registrar páginas e minutos de leitura | Alta | Entregue no MVP — cronômetro fica como evolução |
+| BR-33 | [#45](https://github.com/alvaroXisto/Trabalho-Eng-Software---Book-Rats/issues/45) | HU-06: definir e visualizar meta anual | Média | Entregue no MVP — ofensiva fica como evolução |
+| BR-34 | [#46](https://github.com/alvaroXisto/Trabalho-Eng-Software---Book-Rats/issues/46) | HU-07: feed de postagens com curtidas | Média | Entregue no MVP — emojis ficam como evolução |
+| BR-35 | [#47](https://github.com/alvaroXisto/Trabalho-Eng-Software---Book-Rats/issues/47) | HU-08: publicar postagem de leitura | Alta | Entregue |
 | BR-36 | [#48](https://github.com/alvaroXisto/Trabalho-Eng-Software---Book-Rats/issues/48) | Persistência em banco de dados | Alta | A fazer |
 | BR-37 | [#54](https://github.com/alvaroXisto/Trabalho-Eng-Software---Book-Rats/issues/54) | Slides em PDF e vídeo de 7 a 10 minutos | Alta | Slides entregues; vídeo não será produzido (decisão do grupo) |
 | — | [#6](https://github.com/alvaroXisto/Trabalho-Eng-Software---Book-Rats/issues/6), [#8](https://github.com/alvaroXisto/Trabalho-Eng-Software---Book-Rats/issues/8), [#9](https://github.com/alvaroXisto/Trabalho-Eng-Software---Book-Rats/issues/9), [#11](https://github.com/alvaroXisto/Trabalho-Eng-Software---Book-Rats/issues/11) | HUs antigas (anotações, estatísticas, ofensiva, interações) | Média | A consolidar no backlog futuro |
 
 ## 5. Síntese da sprint corrente (Sprint 8)
 
-Itens priorizados: **BR-24** (consolidação de evidências, uso de IA e autoavaliação) e **BR-25** (CI). Ambos estão concluídos nesta entrega, junto com a verificação final dos itens das sprints anteriores. Permanecem fora desta entrega os itens de produto do backlog futuro (BR-28 a BR-36). Os slides (BR-37) foram produzidos; o vídeo não será entregue por decisão do grupo.
+Itens priorizados: **BR-24** (consolidação de evidências, uso de IA e autoavaliação) e **BR-25** (CI). Ambos estão concluídos. Na complementação final, foram entregues BR-29, BR-30, BR-32, BR-33, BR-34 e BR-35 em versão MVP. Permanecem como evolução BR-31 (upload manual), BR-36 (persistência em banco) e os refinamentos de API externa, cronômetro, ofensiva e emojis. Os slides (BR-37) foram produzidos e o vídeo de até 10 minutos está previsto no roteiro de entrega.

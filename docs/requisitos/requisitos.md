@@ -21,13 +21,13 @@ Por ser uma aplicação inspirada em outra já existente (redes de leitura e apl
 |---|---|---|---|---|---|
 | RF-01 | Cadastro de usuário | O sistema deve permitir que o visitante crie uma conta informando nome e sobrenome (até 50 caracteres), e-mail válido e único, senha com pelo menos um caractere especial e confirmação idêntica; a conta é criada com status `nao_validado`. | Alta | HU-01 / [#23](https://github.com/alvaroXisto/Trabalho-Eng-Software---Book-Rats/issues/23), [#24](https://github.com/alvaroXisto/Trabalho-Eng-Software---Book-Rats/issues/24) | Implementado |
 | RF-02 | Login de usuário | O sistema deve permitir que o usuário autentique-se com e-mail e senha cadastrados; credenciais inválidas não liberam acesso e recebem mensagem genérica. | Alta | HU-00 / [#40](https://github.com/alvaroXisto/Trabalho-Eng-Software---Book-Rats/issues/40) | Implementado no MVP (sem token/JWT) |
-| RF-03 | Buscar livros | O sistema deve permitir busca por nome, autor, gênero e editora, consultando API externa (Google Books) e exibindo capa, total de páginas, autor e ano. | Média | HU-02 / [#41](https://github.com/alvaroXisto/Trabalho-Eng-Software---Book-Rats/issues/41) | Planejado |
-| RF-04 | Organizar biblioteca | O sistema deve permitir adicionar livros à biblioteca e movê-los entre “Quero ler”, “Lendo” e “Lidos”, além de excluí-los. | Alta | HU-03 / [#42](https://github.com/alvaroXisto/Trabalho-Eng-Software---Book-Rats/issues/42) | Planejado |
-| RF-05 | Cadastro manual de livro | O sistema deve permitir cadastrar manualmente um livro com arquivo `.pdf` ou `.epub` e autor de até 255 caracteres. | Baixa | HU-04 / [#43](https://github.com/alvaroXisto/Trabalho-Eng-Software---Book-Rats/issues/43) | Planejado |
-| RF-06 | Registrar leitura | O sistema deve permitir iniciar, pausar e encerrar um cronômetro de leitura, registrar página inicial e final (até 5 caracteres) e comentário de até 1000 caracteres, publicando a sessão no grupo. | Alta | HU-05 / [#44](https://github.com/alvaroXisto/Trabalho-Eng-Software---Book-Rats/issues/44) | Planejado |
-| RF-07 | Definir metas | O sistema deve permitir criar metas por tempo, páginas ou porcentagem, com período, e visualizar gráficos e ofensiva de leitura. | Média | HU-06 / [#45](https://github.com/alvaroXisto/Trabalho-Eng-Software---Book-Rats/issues/45) | Planejado |
-| RF-08 | Visualizar feed | O sistema deve listar postagens do grupo com nome do usuário, capa, livro, tempo lido, páginas avançadas e comentário, permitindo reagir com emoji. | Média | HU-07 / [#46](https://github.com/alvaroXisto/Trabalho-Eng-Software---Book-Rats/issues/46) | Planejado |
-| RF-09 | Publicar postagem | O sistema deve permitir publicar uma leitura escolhendo livro da biblioteca, tempo lido, páginas avançadas e legenda de até 255 caracteres. | Alta | HU-08 / [#47](https://github.com/alvaroXisto/Trabalho-Eng-Software---Book-Rats/issues/47) | Planejado |
+| RF-03 | Buscar livros | O sistema deve permitir busca por nome, autor, gênero e editora, exibindo capa, total de páginas, autor e ano. | Média | HU-02 / [#41](https://github.com/alvaroXisto/Trabalho-Eng-Software---Book-Rats/issues/41) | Implementado no MVP com catálogo local de 22 livros (sem Google Books) |
+| RF-04 | Organizar biblioteca | O sistema deve permitir adicionar livros à biblioteca e movê-los entre “Quero ler”, “Lendo” e “Lidos”, além de excluí-los. | Alta | HU-03 / [#42](https://github.com/alvaroXisto/Trabalho-Eng-Software---Book-Rats/issues/42) | Implementado |
+| RF-05 | Cadastro manual de livro | O sistema deve permitir cadastrar manualmente um livro com arquivo `.pdf` ou `.epub` e autor de até 255 caracteres. | Baixa | HU-04 / [#43](https://github.com/alvaroXisto/Trabalho-Eng-Software---Book-Rats/issues/43) | Não implementado (evolução futura) |
+| RF-06 | Registrar leitura | O sistema deve permitir registrar páginas lidas e tempo dedicado, atualizando o progresso do livro. | Alta | HU-05 / [#44](https://github.com/alvaroXisto/Trabalho-Eng-Software---Book-Rats/issues/44) | Implementado no MVP com registro manual de páginas/minutos (sem cronômetro) |
+| RF-07 | Definir metas | O sistema deve permitir definir uma meta anual de livros e acompanhar o progresso. | Média | HU-06 / [#45](https://github.com/alvaroXisto/Trabalho-Eng-Software---Book-Rats/issues/45) | Implementado no MVP (meta anual de livros; sem metas por tempo/páginas/porcentagem nem ofensiva) |
+| RF-08 | Visualizar feed | O sistema deve listar postagens com autor, livro e comentário, permitindo curtir. | Média | HU-07 / [#46](https://github.com/alvaroXisto/Trabalho-Eng-Software---Book-Rats/issues/46) | Implementado no MVP com curtidas (sem reações por emoji nem grupos fechados) |
+| RF-09 | Publicar postagem | O sistema deve permitir publicar uma leitura escolhendo livro da biblioteca e escrevendo uma legenda de até 280 caracteres. | Alta | HU-08 / [#47](https://github.com/alvaroXisto/Trabalho-Eng-Software---Book-Rats/issues/47) | Implementado no MVP |
 | RF-10 | Validação e consistência dos dados | O sistema deve validar no backend todas as regras do cadastro, retornando 400/409 com código e mensagem, e nunca retornar o hash da senha. | Alta | [#31](https://github.com/alvaroXisto/Trabalho-Eng-Software---Book-Rats/issues/31) a [#36](https://github.com/alvaroXisto/Trabalho-Eng-Software---Book-Rats/issues/36) | Implementado |
 
 ## 4. Requisitos não funcionais
@@ -87,7 +87,7 @@ Como **visitante**, quero **cadastrar meu usuário**, para **acessar a plataform
 
 Como **usuário**, quero **buscar livros**, para **adicioná-los à minha biblioteca**.
 
-**Requisitos relacionados:** RF-03. **Issue:** [#41](https://github.com/alvaroXisto/Trabalho-Eng-Software---Book-Rats/issues/41). **Situação:** planejado.
+**Requisitos relacionados:** RF-03. **Issue:** [#41](https://github.com/alvaroXisto/Trabalho-Eng-Software---Book-Rats/issues/41). **Situação:** implementado no MVP (catálogo local com busca por título, autor, gênero e sinopse).
 
 **Critérios de aceitação:**
 1. Dado que estou na tela de busca, então vejo filtros (nome do livro, autor, gênero, editora) e as ações “Buscar” e “Voltar”.
@@ -97,7 +97,7 @@ Como **usuário**, quero **buscar livros**, para **adicioná-los à minha biblio
 
 Como **usuário**, quero **organizar minha biblioteca**, para **gerir meus livros**.
 
-**Requisitos relacionados:** RF-04. **Issue:** [#42](https://github.com/alvaroXisto/Trabalho-Eng-Software---Book-Rats/issues/42). **Situação:** planejado.
+**Requisitos relacionados:** RF-04. **Issue:** [#42](https://github.com/alvaroXisto/Trabalho-Eng-Software---Book-Rats/issues/42). **Situação:** implementado.
 
 **Critérios de aceitação:**
 1. Dado que encontrei um livro na busca, quando escolho “Adicionar”, então ele passa a integrar minha biblioteca.
@@ -108,7 +108,7 @@ Como **usuário**, quero **organizar minha biblioteca**, para **gerir meus livro
 
 Como **usuário**, quero **cadastrar livros manualmente**, para **ler livros não encontrados na busca**.
 
-**Requisitos relacionados:** RF-05. **Issue:** [#43](https://github.com/alvaroXisto/Trabalho-Eng-Software---Book-Rats/issues/43). **Situação:** planejado.
+**Requisitos relacionados:** RF-05. **Issue:** [#43](https://github.com/alvaroXisto/Trabalho-Eng-Software---Book-Rats/issues/43). **Situação:** não implementado; evolução futura.
 
 **Critérios de aceitação:**
 1. Dado que estou na biblioteca, quando escolho adicionar manualmente, então vejo os campos Livro (arquivo obrigatório, `.pdf` ou `.epub`) e Autor (até 255 caracteres).
@@ -118,7 +118,7 @@ Como **usuário**, quero **cadastrar livros manualmente**, para **ler livros nã
 
 Como **usuário**, quero **cronometrar o tempo de leitura e registrar as páginas**, para **ter controle do meu tempo**.
 
-**Requisitos relacionados:** RF-06, RN-06. **Issue:** [#44](https://github.com/alvaroXisto/Trabalho-Eng-Software---Book-Rats/issues/44). **Situação:** planejado.
+**Requisitos relacionados:** RF-06, RN-06. **Issue:** [#44](https://github.com/alvaroXisto/Trabalho-Eng-Software---Book-Rats/issues/44). **Situação:** implementado parcialmente (registro manual de páginas/minutos; sem cronômetro).
 
 **Critérios de aceitação:**
 1. Dado que vou iniciar uma leitura, então vejo cronômetro (iniciar/pausar/encerrar), página inicial (até 5 caracteres), página final (até 5 caracteres) e comentários (até 1000 caracteres).
@@ -129,7 +129,7 @@ Como **usuário**, quero **cronometrar o tempo de leitura e registrar as página
 
 Como **usuário**, quero **definir metas**, para **me motivar e guiar minha leitura**.
 
-**Requisitos relacionados:** RF-07, RN-08. **Issue:** [#45](https://github.com/alvaroXisto/Trabalho-Eng-Software---Book-Rats/issues/45). **Situação:** planejado.
+**Requisitos relacionados:** RF-07, RN-08. **Issue:** [#45](https://github.com/alvaroXisto/Trabalho-Eng-Software---Book-Rats/issues/45). **Situação:** implementado parcialmente (meta anual de livros; sem metas por tempo/páginas/porcentagem nem ofensiva).
 
 **Critérios de aceitação:**
 1. Dado que estou na tela de metas, então vejo gráficos de metas e de ofensiva (dias seguidos de leitura).
@@ -139,7 +139,7 @@ Como **usuário**, quero **definir metas**, para **me motivar e guiar minha leit
 
 Como **usuário**, quero **ver um feed**, para **acompanhar as postagens dos meus amigos**.
 
-**Requisitos relacionados:** RF-08. **Issue:** [#46](https://github.com/alvaroXisto/Trabalho-Eng-Software---Book-Rats/issues/46). **Situação:** planejado.
+**Requisitos relacionados:** RF-08. **Issue:** [#46](https://github.com/alvaroXisto/Trabalho-Eng-Software---Book-Rats/issues/46). **Situação:** implementado parcialmente (feed com curtidas; sem emoji nem grupos fechados).
 
 **Critérios de aceitação:**
 1. Dado que estou no feed, então vejo as postagens com usuário, capa, livro, tempo lido, páginas avançadas e comentário.
@@ -149,7 +149,7 @@ Como **usuário**, quero **ver um feed**, para **acompanhar as postagens dos meu
 
 Como **usuário**, quero **fazer uma postagem**, para **compartilhar minha leitura com meus amigos**.
 
-**Requisitos relacionados:** RF-09, RN-07. **Issue:** [#47](https://github.com/alvaroXisto/Trabalho-Eng-Software---Book-Rats/issues/47). **Situação:** planejado.
+**Requisitos relacionados:** RF-09, RN-07. **Issue:** [#47](https://github.com/alvaroXisto/Trabalho-Eng-Software---Book-Rats/issues/47). **Situação:** implementado no MVP (livro da biblioteca + legenda de até 280 caracteres).
 
 **Critérios de aceitação:**
 1. Dado que estou na tela de leitura e escolho “Postar”, então vejo os campos Livro (da minha biblioteca, exibindo capa, nome e autor), Tempo lido, Páginas avançadas e Legenda (até 255 caracteres).

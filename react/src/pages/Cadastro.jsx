@@ -98,14 +98,14 @@ export default function Cadastro() {
             O cadastro de <strong>{form.email}</strong> foi registrado com
             status <strong>não validado</strong>. Nesta versão acadêmica o
             e-mail de verificação ainda não é enviado; a conta já pode ser
-            usada para demonstração na tela de login.
+            usada para acessar o sistema.
           </p>
           <button
             type="button"
-            onClick={() => navigate('/')}
+            onClick={() => navigate('/login')}
             className="rounded-full bg-steel px-8 py-3 text-base font-semibold text-white transition-colors hover:bg-charcoal"
           >
-            Voltar
+            Fazer login
           </button>
         </div>
       </AuthLayout>

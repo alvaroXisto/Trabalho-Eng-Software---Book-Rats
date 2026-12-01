@@ -34,7 +34,6 @@ export default function Login() {
   const [errors, setErrors] = useState({})
   const [submitError, setSubmitError] = useState(null)
   const [submitting, setSubmitting] = useState(false)
-  const [usuario, setUsuario] = useState(null)
 
   function handleChange(event) {
     const { name, value } = event.target
@@ -56,7 +55,7 @@ export default function Login() {
     try {
       const usuarioAutenticado = await autenticarUsuario(form)
       salvarSessao(usuarioAutenticado)
-      setUsuario(usuarioAutenticado)
+      navigate('/inicio', { replace: true })
     } catch (error) {
       setSubmitError(
         error?.code === 'CREDENCIAIS_INVALIDAS'
@@ -67,29 +66,6 @@ export default function Login() {
     } finally {
       setSubmitting(false)
     }
-  }
-
-  if (usuario) {
-    return (
-      <AuthLayout>
-        <div className="flex flex-col items-center gap-4 text-center">
-          <h1 className="text-2xl font-semibold text-charcoal">
-            Login realizado!
-          </h1>
-          <p className="max-w-sm text-charcoal/70">
-            Bem-vindo(a), <strong>{usuario.nome}</strong>. Sua sessão foi
-            iniciada nesta aba.
-          </p>
-          <button
-            type="button"
-            onClick={() => navigate('/')}
-            className="rounded-full bg-steel px-8 py-3 text-base font-semibold text-white transition-colors hover:bg-charcoal"
-          >
-            Ir para o início
-          </button>
-        </div>
-      </AuthLayout>
-    )
   }
 
   return (
