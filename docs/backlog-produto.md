@@ -118,4 +118,4 @@ Critérios de desempate: (a) dependência entre itens; (b) risco técnico; (c) v
 
 ## 5. Síntese da sprint corrente (Sprint 8)
 
-Itens priorizados: **BR-24** (consolidação de evidências, uso de IA e autoavaliação) e **BR-25** (CI). Ambos estão concluídos. Na complementação final, foram entregues BR-29, BR-30, BR-32, BR-33, BR-34 e BR-35 em versão MVP. Permanecem como evolução BR-31 (upload manual), BR-36 (persistência em banco) e os refinamentos de API externa, cronômetro, ofensiva e emojis. Os slides (BR-37) foram produzidos e o vídeo de até 10 minutos está previsto no roteiro de entrega.
+Itens priorizados: **BR-24** (consolidação de evidências, uso de IA e autoavaliação) e **BR-25** (CI). Ambos estão concluídos. Na complementação final, foram entregues BR-29, BR-30, BR-32, BR-33, BR-34 e BR-35 em versão MVP. Permanecem como evolução BR-31 (upload manual), BR-36 (persistência em banco) e os refinamentos de API externa, cronômetro, ofensiva e emojis. Os slides (BR-37) foram produzidos e o vídeo de até 10 minutos será gravado manualmente pela equipe.

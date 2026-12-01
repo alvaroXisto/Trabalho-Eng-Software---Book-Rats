@@ -14,7 +14,7 @@ Aplicação web de incentivo à leitura que transforma o hábito de ler em um ac
 | GitHub Project (backlog) | https://github.com/users/alvaroXisto/projects/2/views/1 |
 | Aplicação publicada | Não publicada — execução local documentada na seção 6 |
 | Vídeo final | Até 10 minutos, com documentação e demonstração do sistema — gravação manual da equipe |
-| Slides | [`docs/apresentacao/BookRats-slides.pdf`](docs/apresentacao/BookRats-slides.pdf) (roteiro em [`roteiro-apresentacao.md`](docs/apresentacao/roteiro-apresentacao.md)) |
+| Slides | [`docs/apresentacao/BookRats-slides.pdf`](docs/apresentacao/BookRats-slides.pdf) |
 
 ### Integrantes
 
@@ -107,7 +107,10 @@ O projeto é um **monorepo** com front-end e back-end separados. A estrutura equ
 │   │   └── evidencias-testes.md
 │   ├── sprints/sprint-01.md … sprint-08.md
 │   ├── evidencias/evidencias.md
-│   └── apresentacao/roteiro-apresentacao.md
+│   └── apresentacao/
+│       ├── BookRats-slides.pdf
+│       ├── gerar-slides.py
+│       └── imagens/           # capturas usadas nos slides
 ├── rubrica/autoavaliacao-entregas.md
 └── .github/
     ├── ISSUE_TEMPLATE/
@@ -132,7 +135,6 @@ O projeto é um **monorepo** com front-end e back-end separados. A estrutura equ
 | Evidências de testes | [docs/testes/evidencias-testes.md](docs/testes/evidencias-testes.md) |
 | Uso de IA | [docs/uso-de-ia.md](docs/uso-de-ia.md) |
 | Autoavaliação | [rubrica/autoavaliacao-entregas.md](rubrica/autoavaliacao-entregas.md) |
-| Roteiro da apresentação | [docs/apresentacao/roteiro-apresentacao.md](docs/apresentacao/roteiro-apresentacao.md) |
 
 ### Sprints
 
@@ -375,7 +377,6 @@ Para cada sprint: link permanente da tag (`https://github.com/alvaroXisto/Trabal
 ### 12.4 Entrega final (30/11/2026)
 
 - [x] Slides em PDF em `docs/apresentacao/BookRats-slides.pdf`.
-- [x] Roteiro de demonstração em `docs/apresentacao/roteiro-apresentacao.md`.
 - [ ] Vídeo de até 10 minutos com documentação e demonstração — gravação manual da equipe (o projeto gera os slides em PDF, não o vídeo).
 - [x] Tag `versao-final` publicada.
 - [ ] Links enviados no UFLA Virtual.
@@ -400,4 +401,4 @@ powershell -ExecutionPolicy Bypass -File scripts/fechar-issues.ps1
 | 6 | 09/11/2026 | Arquitetura e integração | Concluída |
 | 7 | 16/11/2026 | Testes e defeitos | Concluída |
 | 8 | 23/11/2026 | Consolidação, CI e evidências | Concluída |
-| Final | 30/11/2026 | Funcionalidades completas, slides, roteiro, vídeo de até 10 min e tag `versao-final` | Em finalização |
+| Final | 30/11/2026 | Funcionalidades completas, slides, vídeo de até 10 min e tag `versao-final` | Em finalização |
