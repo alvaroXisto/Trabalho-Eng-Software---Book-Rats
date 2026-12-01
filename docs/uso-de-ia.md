@@ -51,4 +51,4 @@ O grupo utilizou ferramentas de IA como **apoio** à produção de rascunhos, à
 | Data | Responsável | Ação |
 |---|---|---|
 | 23/11/2026 | Maike / Reginaldo | Consolidação do registro de uso de IA e revisão dos artefatos apoiados. |
-| 30/11/2026 | Equipe | Revisão final, tag `versao-final`, slides atualizados e telas de produto concluídas. O vídeo será gravado manualmente pela equipe. |
+| 30/11/2026 | Equipe | Revisão final, tag `versao-final`, slides atualizados e telas de produto concluídas. O vídeo foi publicado no YouTube. |

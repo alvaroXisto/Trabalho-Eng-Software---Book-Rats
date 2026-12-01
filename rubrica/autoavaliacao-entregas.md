@@ -17,7 +17,7 @@
 | 8 | 0,75 | 0,70 | 0,45 | 0,50 | **2,40** |
 | **Total** | — | — | — | — | **19,50 / 20,00** |
 
-> A entrega e apresentação final (5,0 pontos) foi consolidada em 30/11/2026: tag `versao-final` publicada, slides atualizados com capturas reais e telas de produto implementadas. O vídeo de até 10 minutos será gravado manualmente pela equipe.
+> A entrega e apresentação final (5,0 pontos) foi consolidada em 30/11/2026: tag `versao-final` publicada, slides atualizados com capturas reais e telas de produto implementadas. O vídeo de até 10 minutos foi publicado no YouTube.
 
 ## 2. Justificativas por sprint
 
@@ -75,7 +75,7 @@
 - **Artefato central:** evidências completas, análise de defeitos, situação dos requisitos e limitações.
 - **Incremento:** versão estável, CI configurado e build/lint verdes; no complemento final foram entregues catálogo, biblioteca, leitura, metas, feed e perfil, com 61 testes.
 - **Scrum/gestão:** itens planejados concluídos; revisão final consolidada com tag `versao-final` e 61 testes verdes.
-- **GitHub/doc:** documentação completa; slides atualizados com capturas reais; deploy pendente; vídeo será gravado manualmente pela equipe.
+- **GitHub/doc:** documentação completa; slides atualizados com capturas reais; deploy pendente; vídeo publicado no YouTube.
 
 ## 3. Pontos fortes do grupo
 
@@ -90,7 +90,7 @@
 - Publicar a aplicação ou registrar claramente a execução local (já documentada).
 - Ampliar a suíte para testes de interface (E2E) e para as funcionalidades do backlog.
 - Implementar persistência real e sessão por token.
-- Slides em PDF atualizados até 30/11 (feito) e vídeo de até 10 minutos a ser gravado manualmente pela equipe.
+- Slides em PDF atualizados até 30/11 e vídeo de até 10 minutos publicado no YouTube.
 
 ## 5. Checklist final da disciplina
 
@@ -102,8 +102,8 @@
 - [x] Limitações e trabalhos futuros.
 - [x] CI configurado.
 - [x] Slides em PDF em `docs/apresentacao/BookRats-slides.pdf`.
-- [ ] Vídeo de até 10 minutos — gravação manual da equipe.
-- [ ] Tag `versao-final` publicada.
+- [x] Vídeo de até 10 minutos — [assistir no YouTube](https://youtu.be/FVe3OzwU4Do).
+- [x] Tag `versao-final` publicada.
 - [ ] Links enviados no UFLA Virtual.
 
 ## 6. Assinatura

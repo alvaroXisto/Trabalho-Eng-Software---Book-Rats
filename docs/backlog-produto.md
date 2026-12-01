@@ -6,7 +6,7 @@
 |---|---|
 | GitHub Project | https://github.com/users/alvaroXisto/projects/2/views/1 |
 | Repositório | https://github.com/alvaroXisto/Trabalho-Eng-Software---Book-Rats |
-| Última atualização | 23/11/2026 (Sprint 8) |
+| Última atualização | 30/11/2026 (complemento final) |
 | Responsável pela manutenção | Reginaldo Oliveira Fernandes (@Reginald2022), com revisão do grupo |
 
 ## 2. Forma de priorização
@@ -113,9 +113,9 @@ Critérios de desempate: (a) dependência entre itens; (b) risco técnico; (c) v
 | BR-34 | [#46](https://github.com/alvaroXisto/Trabalho-Eng-Software---Book-Rats/issues/46) | HU-07: feed de postagens com curtidas | Média | Entregue no MVP — emojis ficam como evolução |
 | BR-35 | [#47](https://github.com/alvaroXisto/Trabalho-Eng-Software---Book-Rats/issues/47) | HU-08: publicar postagem de leitura | Alta | Entregue |
 | BR-36 | [#48](https://github.com/alvaroXisto/Trabalho-Eng-Software---Book-Rats/issues/48) | Persistência em banco de dados | Alta | A fazer |
-| BR-37 | [#54](https://github.com/alvaroXisto/Trabalho-Eng-Software---Book-Rats/issues/54) | Slides em PDF e vídeo de até 10 minutos | Alta | Slides entregues; vídeo será gravado manualmente pela equipe |
+| BR-37 | [#54](https://github.com/alvaroXisto/Trabalho-Eng-Software---Book-Rats/issues/54) | Slides em PDF e vídeo de até 10 minutos | Alta | Entregue — slides em PDF e vídeo no YouTube |
 | — | [#6](https://github.com/alvaroXisto/Trabalho-Eng-Software---Book-Rats/issues/6), [#8](https://github.com/alvaroXisto/Trabalho-Eng-Software---Book-Rats/issues/8), [#9](https://github.com/alvaroXisto/Trabalho-Eng-Software---Book-Rats/issues/9), [#11](https://github.com/alvaroXisto/Trabalho-Eng-Software---Book-Rats/issues/11) | HUs antigas (anotações, estatísticas, ofensiva, interações) | Média | A consolidar no backlog futuro |
 
 ## 5. Síntese da sprint corrente (Sprint 8)
 
-Itens priorizados: **BR-24** (consolidação de evidências, uso de IA e autoavaliação) e **BR-25** (CI). Ambos estão concluídos. Na complementação final, foram entregues BR-29, BR-30, BR-32, BR-33, BR-34 e BR-35 em versão MVP. Permanecem como evolução BR-31 (upload manual), BR-36 (persistência em banco) e os refinamentos de API externa, cronômetro, ofensiva e emojis. Os slides (BR-37) foram produzidos e o vídeo de até 10 minutos será gravado manualmente pela equipe.
+Itens priorizados: **BR-24** (consolidação de evidências, uso de IA e autoavaliação) e **BR-25** (CI). Ambos estão concluídos. Na complementação final, foram entregues BR-29, BR-30, BR-32, BR-33, BR-34 e BR-35 em versão MVP. Permanecem como evolução BR-31 (upload manual), BR-36 (persistência em banco) e os refinamentos de API externa, cronômetro, ofensiva e emojis. Os slides (BR-37) e o vídeo de até 10 minutos foram entregues; o link está no README.

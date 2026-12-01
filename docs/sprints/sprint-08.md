@@ -33,7 +33,7 @@ Consolidar a aplicação e a documentação, executar a validação final, confi
 |---|---|---|---|---|
 | [#30](https://github.com/alvaroXisto/Trabalho-Eng-Software---Book-Rats/issues/30) a [#39](https://github.com/alvaroXisto/Trabalho-Eng-Software---Book-Rats/issues/39) | Revisão de plano, testes e defeitos | Equipe | Todos os critérios atendidos e suíte verde | Concluído |
 | [#18](https://github.com/alvaroXisto/Trabalho-Eng-Software---Book-Rats/issues/18) a [#52](https://github.com/alvaroXisto/Trabalho-Eng-Software---Book-Rats/issues/52) | Revisão dos artefatos das sprints 1 a 6 | Equipe | Documentação coerente com o código | Concluído |
-| [#54](https://github.com/alvaroXisto/Trabalho-Eng-Software---Book-Rats/issues/54) | BR-37 Slides e vídeo | Equipe | PDF em `docs/apresentacao/` e link no README | Slides entregues; vídeo de até 10 min em gravação manual |
+| [#54](https://github.com/alvaroXisto/Trabalho-Eng-Software---Book-Rats/issues/54) | BR-37 Slides e vídeo | Equipe | PDF em `docs/apresentacao/` e link no README | Slides e vídeo entregues; link no README |
 
 ## 5. Artefato central da disciplina
 
@@ -94,10 +94,10 @@ Consolidar a aplicação e a documentação, executar a validação final, confi
 ## 11. Revisão do incremento
 
 - **O que foi concluído:** 61 testes verdes, lint/build sem erros, CI configurado, documentação completa, 7 defeitos corrigidos e telas/APIs de catálogo, biblioteca, leitura, metas, feed e perfil.
-- **O que não foi concluído:** upload manual de PDF/EPUB, busca externa, cronômetro, metas por tempo/páginas/porcentagem, ofensiva, reações por emoji, deploy público e gravação final do vídeo.
+- **O que não foi concluído:** upload manual de PDF/EPUB, busca externa, cronômetro, metas por tempo/páginas/porcentagem, ofensiva, reações por emoji e deploy público.
 - **Demonstração realizada:** cadastro, login, navegação autenticada, busca, biblioteca, registro de leitura, metas e feed; execução da suíte e build.
-- **Feedback recebido:** documentação e código estão coerentes; próximos passos são gravar o vídeo e enviar os links.
-- **Ajustes necessários:** gravar o vídeo de até 10 minutos com documentação e demonstração e mover a tag `versao-final` para o commit final.
+- **Feedback recebido:** documentação e código estão coerentes; próximos passos são enviar os links no UFLA Virtual.
+- **Ajustes necessários:** vídeo publicado e tag `versao-final` movida para o commit final; resta enviar os links no UFLA Virtual.
 
 ## 12. Dificuldades e riscos
 
@@ -108,7 +108,6 @@ Consolidar a aplicação e a documentação, executar a validação final, confi
 ## 13. Pendências para a próxima entrega (30/11)
 
 - Slides em PDF atualizados (`docs/apresentacao/BookRats-slides.pdf`).
-- Gravação manual do vídeo de até 10 minutos.
 - Mover a tag `versao-final` para o commit final e enviar os links no UFLA Virtual.
 - Se possível, publicar a aplicação e atualizar o link.
 

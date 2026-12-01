@@ -1,7 +1,7 @@
 # Modelagem do sistema — BookRats
 
 > Sprint 3. Issue: [#50 — BR-09 Modelar o sistema](https://github.com/alvaroXisto/Trabalho-Eng-Software---Book-Rats/issues/50).
-> Atualizado na Sprint 8 para refletir o que foi implementado. Fontes Mermaid em `docs/modelagem/imagens/`.
+> Atualizado na Sprint 8 para refletir o que foi implementado. Fontes Mermaid e imagens renderizadas em `docs/modelagem/imagens/`.
 > Os diagramas abaixo são renderizados automaticamente pelo GitHub.
 
 ## 1. Objetivo e método
@@ -261,15 +261,39 @@ flowchart TD
 | RF-09 Postagem | UC8 | `Postagem`, `SessaoLeitura` | — | — | Seção 7 |
 | RF-10 Validação | UC1, UC0 | `Usuario` | Seção 4 | Usuário | — |
 
-## 9. Arquivos-fonte dos diagramas
+## 9. Diagramas renderizados e arquivos-fonte
 
-| Diagrama | Fonte |
-|---|---|
-| Casos de uso | [`imagens/casos-de-uso.mmd`](imagens/casos-de-uso.mmd) |
-| Modelo de domínio | [`imagens/modelo-dominio.mmd`](imagens/modelo-dominio.mmd) |
-| Sequência de cadastro | [`imagens/sequencia-cadastro.mmd`](imagens/sequencia-cadastro.mmd) |
-| Estados do usuário | [`imagens/estados-usuario.mmd`](imagens/estados-usuario.mmd) |
-| Estados do livro | [`imagens/estados-livro.mmd`](imagens/estados-livro.mmd) |
-| Atividade de leitura | [`imagens/atividade-leitura.mmd`](imagens/atividade-leitura.mmd) |
+| Diagrama | Imagem | Fonte |
+|---|---|---|
+| Casos de uso | [`imagens/casos-de-uso.png`](imagens/casos-de-uso.png) | [`imagens/casos-de-uso.mmd`](imagens/casos-de-uso.mmd) |
+| Modelo de domínio | [`imagens/modelo-dominio.png`](imagens/modelo-dominio.png) | [`imagens/modelo-dominio.mmd`](imagens/modelo-dominio.mmd) |
+| Sequência de cadastro | [`imagens/sequencia-cadastro.png`](imagens/sequencia-cadastro.png) | [`imagens/sequencia-cadastro.mmd`](imagens/sequencia-cadastro.mmd) |
+| Estados do usuário | [`imagens/estados-usuario.png`](imagens/estados-usuario.png) | [`imagens/estados-usuario.mmd`](imagens/estados-usuario.mmd) |
+| Estados do livro | [`imagens/estados-livro.png`](imagens/estados-livro.png) | [`imagens/estados-livro.mmd`](imagens/estados-livro.mmd) |
+| Atividade de leitura | [`imagens/atividade-leitura.png`](imagens/atividade-leitura.png) | [`imagens/atividade-leitura.mmd`](imagens/atividade-leitura.mmd) |
 
-> Os arquivos `.mmd` são a fonte editável (Mermaid). O GitHub renderiza os diagramas diretamente neste documento, garantindo legibilidade sem depender de links externos.
+> As imagens PNG estão versionadas no repositório e podem ser abertas diretamente no GitHub. Os arquivos `.mmd` permanecem como fonte editável (Mermaid).
+
+### 9.1 Casos de uso
+
+![Casos de uso](imagens/casos-de-uso.png)
+
+### 9.2 Modelo de domínio
+
+![Modelo de domínio](imagens/modelo-dominio.png)
+
+### 9.3 Sequência de cadastro
+
+![Sequência de cadastro](imagens/sequencia-cadastro.png)
+
+### 9.4 Estados do usuário
+
+![Estados do usuário](imagens/estados-usuario.png)
+
+### 9.5 Estados do livro
+
+![Estados do livro](imagens/estados-livro.png)
+
+### 9.6 Atividade de leitura
+
+![Atividade de leitura](imagens/atividade-leitura.png)

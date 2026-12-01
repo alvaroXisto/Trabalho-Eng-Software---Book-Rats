@@ -98,7 +98,7 @@ O projeto é um **monorepo** com front-end e back-end separados. A estrutura equ
 │   │   └── HUs/               # PDFs originais + índice hus.md
 │   ├── modelagem/
 │   │   ├── modelagem.md
-│   │   └── imagens/           # fontes Mermaid (.mmd)
+│   │   └── imagens/           # fontes Mermaid + PNGs renderizados
 │   ├── projeto/decisoes-de-projeto.md
 │   ├── padroes/padroes-de-projeto.md
 │   ├── arquitetura/arquitetura.md
@@ -401,4 +401,4 @@ powershell -ExecutionPolicy Bypass -File scripts/fechar-issues.ps1
 | 6 | 09/11/2026 | Arquitetura e integração | Concluída |
 | 7 | 16/11/2026 | Testes e defeitos | Concluída |
 | 8 | 23/11/2026 | Consolidação, CI e evidências | Concluída |
-| Final | 30/11/2026 | Funcionalidades completas, slides, vídeo de até 10 min e tag `versao-final` | Em finalização |
+| Final | 30/11/2026 | Funcionalidades completas, slides, vídeo de até 10 min e tag `versao-final` | Concluída |
