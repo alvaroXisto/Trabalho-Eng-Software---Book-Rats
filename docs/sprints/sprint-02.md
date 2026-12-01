@@ -39,11 +39,11 @@ Transformar a visão inicial em requisitos claros, priorizados e verificáveis, 
 
 | Arquivo | Alteração | Motivo | Commit |
 |---|---|---|---|
-| `README.md` | Ajuste de integrantes, links e resumo | Refletir o escopo definido | [eb3cd52](https://github.com/alvaroXisto/Trabalho-Eng-Software---Book-Rats/commit/eb3cd52), [7015dd6](https://github.com/alvaroXisto/Trabalho-Eng-Software---Book-Rats/commit/7015dd6) |
-| `docs/visao-geral.md` | Detalhamento de público, escopo e diferenciais | Refinamento após requisitos | [1d4d05b](https://github.com/alvaroXisto/Trabalho-Eng-Software---Book-Rats/commit/1d4d05b) |
+| `README.md` | Ajuste de integrantes, links e resumo | Refletir o escopo definido | [3c854be](https://github.com/alvaroXisto/Trabalho-Eng-Software---Book-Rats/commit/3c854be), [73bbe9c](https://github.com/alvaroXisto/Trabalho-Eng-Software---Book-Rats/commit/73bbe9c) |
+| `docs/visao-geral.md` | Detalhamento de público, escopo e diferenciais | Refinamento após requisitos | [70d62da](https://github.com/alvaroXisto/Trabalho-Eng-Software---Book-Rats/commit/70d62da) |
 | `docs/backlog-produto.md` | Inclusão do backlog BR-01 a BR-37 e prioridades | Organização do trabalho | Atividade no Project / Issues |
-| `react/src/pages/Cadastro.jsx` | Tela de cadastro com validações e estados de erro/sucesso | Implementar HU-01 | [29471a5](https://github.com/alvaroXisto/Trabalho-Eng-Software---Book-Rats/commit/29471a5), [c53c268](https://github.com/alvaroXisto/Trabalho-Eng-Software---Book-Rats/commit/c53c268) |
-| `backend/src/` | Rota, controller e serviço de cadastro | Implementar HU-01 | [e315d5b](https://github.com/alvaroXisto/Trabalho-Eng-Software---Book-Rats/commit/e315d5b) |
+| `react/src/pages/Cadastro.jsx` | Tela de cadastro com validações e estados de erro/sucesso | Implementar HU-01 | [f987d18](https://github.com/alvaroXisto/Trabalho-Eng-Software---Book-Rats/commit/f987d18), [d130c9d](https://github.com/alvaroXisto/Trabalho-Eng-Software---Book-Rats/commit/d130c9d) |
+| `backend/src/` | Rota, controller e serviço de cadastro | Implementar HU-01 | [bc298b8](https://github.com/alvaroXisto/Trabalho-Eng-Software---Book-Rats/commit/bc298b8) |
 
 ## 7. Incremento da aplicação web
 
@@ -56,18 +56,18 @@ Transformar a visão inicial em requisitos claros, priorizados e verificáveis, 
 
 | Item | Issue/Requisito | Artefato ou código | Commit/Teste/Evidência |
 |---|---|---|---|
-| HUs | BR-05 / RF-01 a RF-09 | `docs/requisitos/HUs/` | [19b29ab](https://github.com/alvaroXisto/Trabalho-Eng-Software---Book-Rats/commit/19b29ab), [f4cd938](https://github.com/alvaroXisto/Trabalho-Eng-Software---Book-Rats/commit/f4cd938) |
-| Requisitos | BR-06 | `docs/requisitos/requisitos.md` | [80b1d4a](https://github.com/alvaroXisto/Trabalho-Eng-Software---Book-Rats/commit/80b1d4a) |
-| Tela de cadastro | BR-07 / RF-01 | `react/src/pages/Cadastro.jsx` | [29471a5](https://github.com/alvaroXisto/Trabalho-Eng-Software---Book-Rats/commit/29471a5) |
-| Endpoint | BR-08 / RF-01 | `backend/src/routes/usuarios.routes.js` | [e315d5b](https://github.com/alvaroXisto/Trabalho-Eng-Software---Book-Rats/commit/e315d5b) |
+| HUs | BR-05 / RF-01 a RF-09 | `docs/requisitos/HUs/` | [d035126](https://github.com/alvaroXisto/Trabalho-Eng-Software---Book-Rats/commit/d035126), [a5cb14c](https://github.com/alvaroXisto/Trabalho-Eng-Software---Book-Rats/commit/a5cb14c) |
+| Requisitos | BR-06 | `docs/requisitos/requisitos.md` | [63f047d](https://github.com/alvaroXisto/Trabalho-Eng-Software---Book-Rats/commit/63f047d) |
+| Tela de cadastro | BR-07 / RF-01 | `react/src/pages/Cadastro.jsx` | [f987d18](https://github.com/alvaroXisto/Trabalho-Eng-Software---Book-Rats/commit/f987d18) |
+| Endpoint | BR-08 / RF-01 | `backend/src/routes/usuarios.routes.js` | [bc298b8](https://github.com/alvaroXisto/Trabalho-Eng-Software---Book-Rats/commit/bc298b8) |
 
 ## 9. Evidências de colaboração
 
 | Integrante | Issues/atividades | Commits ou PRs relevantes |
 |---|---|---|
-| Álvaro Xisto | BR-05, BR-06; HUs e requisitos | `19b29ab`, `80b1d4a`, `f4cd938` |
-| Eduardo Cintra | BR-07; tela de cadastro e paleta | `29471a5`, `ae6b0a3`, `e1cc79e`, `c53c268` |
-| Maike Rosa | BR-08; endpoint e serviço | `e315d5b` |
+| Álvaro Xisto | BR-05, BR-06; HUs e requisitos | `d035126`, `63f047d`, `a5cb14c` |
+| Eduardo Cintra | BR-07; tela de cadastro e paleta | `f987d18`, `c7d62d1`, `653e74b`, `d130c9d` |
+| Maike Rosa | BR-08; endpoint e serviço | `bc298b8` |
 | Reginaldo Fernandes | Apoio na especificação dos RF/RNF e revisão dos critérios | Issues #21 e #22 |
 | Alexandre Borges Filho | Revisão dos critérios de aceitação das HUs | Atividade registrada em reunião |
 

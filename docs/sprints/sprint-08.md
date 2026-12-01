@@ -33,7 +33,7 @@ Consolidar a aplicação e a documentação, executar a validação final, confi
 |---|---|---|---|---|
 | [#30](https://github.com/alvaroXisto/Trabalho-Eng-Software---Book-Rats/issues/30) a [#39](https://github.com/alvaroXisto/Trabalho-Eng-Software---Book-Rats/issues/39) | Revisão de plano, testes e defeitos | Equipe | Todos os critérios atendidos e suíte verde | Concluído |
 | [#18](https://github.com/alvaroXisto/Trabalho-Eng-Software---Book-Rats/issues/18) a [#52](https://github.com/alvaroXisto/Trabalho-Eng-Software---Book-Rats/issues/52) | Revisão dos artefatos das sprints 1 a 6 | Equipe | Documentação coerente com o código | Concluído |
-| [#54](https://github.com/alvaroXisto/Trabalho-Eng-Software---Book-Rats/issues/54) | BR-37 Slides e vídeo | Equipe | PDF em `docs/apresentacao/`, roteiro do vídeo e link no README | Slides e roteiro entregues; vídeo de até 10 min em finalização |
+| [#54](https://github.com/alvaroXisto/Trabalho-Eng-Software---Book-Rats/issues/54) | BR-37 Slides e vídeo | Equipe | PDF em `docs/apresentacao/` e link no README | Slides entregues; vídeo de até 10 min em gravação manual |
 
 ## 5. Artefato central da disciplina
 
@@ -108,7 +108,7 @@ Consolidar a aplicação e a documentação, executar a validação final, confi
 ## 13. Pendências para a próxima entrega (30/11)
 
 - Slides em PDF atualizados (`docs/apresentacao/BookRats-slides.pdf`).
-- Roteiro e gravação do vídeo de até 10 minutos (`docs/apresentacao/roteiro-video.md`).
+- Gravação manual do vídeo de até 10 minutos.
 - Mover a tag `versao-final` para o commit final e enviar os links no UFLA Virtual.
 - Se possível, publicar a aplicação e atualizar o link.
 

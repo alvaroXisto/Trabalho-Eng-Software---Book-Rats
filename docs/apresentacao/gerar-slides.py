@@ -371,13 +371,10 @@ def slide_scrum(c, numero):
 
     c.setFillColor(CHARCOAL)
     c.roundRect(MARGEM, 90, 848, 110, 12, stroke=0, fill=1)
-    c.setFillColor(SKY)
-    c.setFont("Helvetica-Bold", 15)
-    c.drawString(MARGEM + 18, 170, "Entrega")
     c.setFillColor(SAGE)
-    c.setFont("Helvetica", 11)
-    c.drawString(MARGEM + 18, 146, "Repositório consolidado, documentação, slides, vídeo de até 10 min e tag versao-final.")
-    c.drawString(MARGEM + 18, 124, "Execução local documentada no README (backend + frontend).")
+    c.setFont("Helvetica", 12)
+    c.drawString(MARGEM + 18, 156, "Repositório consolidado, documentação, slides, vídeo de até 10 min e tag versao-final.")
+    c.drawString(MARGEM + 18, 130, "Execução local documentada no README (backend + frontend).")
     rodape(c, numero)
     c.showPage()
 
@@ -396,15 +393,14 @@ def slide_links(c, numero):
         "Repositório: github.com/alvaroXisto/Trabalho-Eng-Software---Book-Rats",
         "Projeto: github.com/users/alvaroXisto/projects/2/views/1",
         "Slides: docs/apresentacao/BookRats-slides.pdf",
-        "Vídeo: docs/apresentacao/roteiro-video.md",
         "Tag final: versao-final",
     ]
-    y = 300
+    y = 280
     for linha in linhas:
         c.setFillColor(SKY)
         c.drawString(MARGEM, y, "•")
         wrap(c, linha, MARGEM + 18, y, 780, tamanho=13, cor=SAGE, entrelinha=18)
-        y -= 38
+        y -= 44
     c.setFillColor(HexColor("#a8ad9a"))
     c.setFont("Helvetica", 10)
     c.drawString(MARGEM, 56, "Engenharia de Software — GCC188 — UFLA 2026/2")

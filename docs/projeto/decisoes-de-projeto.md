@@ -57,7 +57,7 @@
 
 **Consequências:** positivas: testes unitários do serviço sem HTTP, troca de persistência facilitada; negativas: mais arquivos e necessidade de mapear erros (resolvida pelo ADR-04).
 
-**Evidência da refatoração:** commits [21737f1](https://github.com/alvaroXisto/Trabalho-Eng-Software---Book-Rats/commit/21737f1) e [7de579a](https://github.com/alvaroXisto/Trabalho-Eng-Software---Book-Rats/commit/7de579a) (branch `feature/backend-camadas`), incorporados a esta entrega.
+**Evidência da refatoração:** commits [529880e](https://github.com/alvaroXisto/Trabalho-Eng-Software---Book-Rats/commit/529880e) e [855db10](https://github.com/alvaroXisto/Trabalho-Eng-Software---Book-Rats/commit/855db10) (branch `feature/backend-camadas`), incorporados a esta entrega.
 
 ## 5. ADR-04 — Erro de domínio + middleware central de erros
 
@@ -149,4 +149,4 @@
 
 **Por que a alteração foi necessária:** os defeitos DEF-01 a DEF-05 (issues #32 a #36) mostravam que o backend não aplicava as regras da HU-01; a refatoração era pré-requisito para corrigi-los com testabilidade.
 
-**Evidências:** arquivos citados, testes `backend/test/usuario.validator.test.js`, `backend/test/senha.test.js`, `backend/test/usuarios.service.test.js` e commits [21737f1](https://github.com/alvaroXisto/Trabalho-Eng-Software---Book-Rats/commit/21737f1) / [7de579a](https://github.com/alvaroXisto/Trabalho-Eng-Software---Book-Rats/commit/7de579a).
+**Evidências:** arquivos citados, testes `backend/test/usuario.validator.test.js`, `backend/test/senha.test.js`, `backend/test/usuarios.service.test.js` e commits [529880e](https://github.com/alvaroXisto/Trabalho-Eng-Software---Book-Rats/commit/529880e) / [855db10](https://github.com/alvaroXisto/Trabalho-Eng-Software---Book-Rats/commit/855db10).

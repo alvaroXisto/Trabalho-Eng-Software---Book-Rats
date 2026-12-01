@@ -102,7 +102,7 @@
 - [x] Limitações e trabalhos futuros.
 - [x] CI configurado.
 - [x] Slides em PDF em `docs/apresentacao/BookRats-slides.pdf`.
-- [ ] Vídeo de até 10 minutos — gravação manual da equipe (roteiro em `docs/apresentacao/roteiro-video.md`).
+- [ ] Vídeo de até 10 minutos — gravação manual da equipe.
 - [ ] Tag `versao-final` publicada.
 - [ ] Links enviados no UFLA Virtual.
 

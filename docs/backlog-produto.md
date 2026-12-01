@@ -113,7 +113,7 @@ Critérios de desempate: (a) dependência entre itens; (b) risco técnico; (c) v
 | BR-34 | [#46](https://github.com/alvaroXisto/Trabalho-Eng-Software---Book-Rats/issues/46) | HU-07: feed de postagens com curtidas | Média | Entregue no MVP — emojis ficam como evolução |
 | BR-35 | [#47](https://github.com/alvaroXisto/Trabalho-Eng-Software---Book-Rats/issues/47) | HU-08: publicar postagem de leitura | Alta | Entregue |
 | BR-36 | [#48](https://github.com/alvaroXisto/Trabalho-Eng-Software---Book-Rats/issues/48) | Persistência em banco de dados | Alta | A fazer |
-| BR-37 | [#54](https://github.com/alvaroXisto/Trabalho-Eng-Software---Book-Rats/issues/54) | Slides em PDF e vídeo de até 10 minutos | Alta | Slides entregues; vídeo será gravado manualmente pela equipe (roteiro pronto) |
+| BR-37 | [#54](https://github.com/alvaroXisto/Trabalho-Eng-Software---Book-Rats/issues/54) | Slides em PDF e vídeo de até 10 minutos | Alta | Slides entregues; vídeo será gravado manualmente pela equipe |
 | — | [#6](https://github.com/alvaroXisto/Trabalho-Eng-Software---Book-Rats/issues/6), [#8](https://github.com/alvaroXisto/Trabalho-Eng-Software---Book-Rats/issues/8), [#9](https://github.com/alvaroXisto/Trabalho-Eng-Software---Book-Rats/issues/9), [#11](https://github.com/alvaroXisto/Trabalho-Eng-Software---Book-Rats/issues/11) | HUs antigas (anotações, estatísticas, ofensiva, interações) | Média | A consolidar no backlog futuro |
 
 ## 5. Síntese da sprint corrente (Sprint 8)

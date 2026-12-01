@@ -39,10 +39,10 @@ Definir com precisão o problema, o público e a visão inicial do BookRats, al�
 
 | Arquivo | Alteração | Motivo | Commit |
 |---|---|---|---|
-| `README.md` | Identificação do projeto, problema, integrantes e links | Formalizar o projeto no repositório | [22f3155](https://github.com/alvaroXisto/Trabalho-Eng-Software---Book-Rats/commit/22f3155), [745a85f](https://github.com/alvaroXisto/Trabalho-Eng-Software---Book-Rats/commit/745a85f) |
-| `react/` | Configuração de Vite, Tailwind e estrutura de pastas | Criar o esqueleto do front-end | [7ed8398](https://github.com/alvaroXisto/Trabalho-Eng-Software---Book-Rats/commit/7ed8398) |
-| `backend/` | Esqueleto Node.js + Express com `/api/health` | Criar o esqueleto do back-end | [e315d5b](https://github.com/alvaroXisto/Trabalho-Eng-Software---Book-Rats/commit/e315d5b) |
-| `docs/visao-geral.md` | Criação da visão inicial | Iniciar documentação | [ed281f0](https://github.com/alvaroXisto/Trabalho-Eng-Software---Book-Rats/commit/ed281f0) |
+| `README.md` | Identificação do projeto, problema, integrantes e links | Formalizar o projeto no repositório | [4aa9fdf](https://github.com/alvaroXisto/Trabalho-Eng-Software---Book-Rats/commit/4aa9fdf), [032dc07](https://github.com/alvaroXisto/Trabalho-Eng-Software---Book-Rats/commit/032dc07) |
+| `react/` | Configuração de Vite, Tailwind e estrutura de pastas | Criar o esqueleto do front-end | [42eee45](https://github.com/alvaroXisto/Trabalho-Eng-Software---Book-Rats/commit/42eee45) |
+| `backend/` | Esqueleto Node.js + Express com `/api/health` | Criar o esqueleto do back-end | [bc298b8](https://github.com/alvaroXisto/Trabalho-Eng-Software---Book-Rats/commit/bc298b8) |
+| `docs/visao-geral.md` | Criação da visão inicial | Iniciar documentação | [86c38ce](https://github.com/alvaroXisto/Trabalho-Eng-Software---Book-Rats/commit/86c38ce) |
 
 ## 7. Incremento da aplicação web
 
@@ -55,18 +55,18 @@ Definir com precisão o problema, o público e a visão inicial do BookRats, al�
 
 | Item | Issue/Requisito | Artefato ou código | Commit/Teste/Evidência |
 |---|---|---|---|
-| Problema e visão | BR-01 | `docs/visao-geral.md` | [ed281f0](https://github.com/alvaroXisto/Trabalho-Eng-Software---Book-Rats/commit/ed281f0) |
+| Problema e visão | BR-01 | `docs/visao-geral.md` | [86c38ce](https://github.com/alvaroXisto/Trabalho-Eng-Software---Book-Rats/commit/86c38ce) |
 | Backlog inicial | BR-02 | GitHub Project + `docs/backlog-produto.md` | Project linkado no README |
-| Estrutura do front | BR-03 | `react/` | [7ed8398](https://github.com/alvaroXisto/Trabalho-Eng-Software---Book-Rats/commit/7ed8398) |
-| Estrutura do back | BR-04 / RNF-07 | `backend/` + `/api/health` | [e315d5b](https://github.com/alvaroXisto/Trabalho-Eng-Software---Book-Rats/commit/e315d5b) |
+| Estrutura do front | BR-03 | `react/` | [42eee45](https://github.com/alvaroXisto/Trabalho-Eng-Software---Book-Rats/commit/42eee45) |
+| Estrutura do back | BR-04 / RNF-07 | `backend/` + `/api/health` | [bc298b8](https://github.com/alvaroXisto/Trabalho-Eng-Software---Book-Rats/commit/bc298b8) |
 
 ## 9. Evidências de colaboração
 
 | Integrante | Issues/atividades | Commits ou PRs relevantes |
 |---|---|---|
-| Álvaro Xisto | BR-01, BR-02; README e visão | `22f3155`, `745a85f`, `ed281f0` |
-| Eduardo Cintra | BR-03; estrutura e componentes iniciais | `7ed8398` |
-| Maike Rosa | BR-04; esqueleto Express | `e315d5b` |
+| Álvaro Xisto | BR-01, BR-02; README e visão | `4aa9fdf`, `032dc07`, `86c38ce` |
+| Eduardo Cintra | BR-03; estrutura e componentes iniciais | `42eee45` |
+| Maike Rosa | BR-04; esqueleto Express | `bc298b8` |
 | Reginaldo Fernandes | Criação do GitHub Project, rótulos, milestones e backlog BR-01 a BR-37 | Atividade registrada nas Issues e no Project |
 | Alexandre Borges Filho | Participação na definição do problema e revisão dos artefatos | Atividade registrada em reunião |
 

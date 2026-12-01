@@ -39,22 +39,22 @@ Organizar internamente a solução aplicando princípios de responsabilidade, mo
 |---|---|---|---|
 | `docs/modelagem/modelagem.md` | Inclusão da entidade `Usuario` e da sequência de cadastro | Refletir o código | Commit desta entrega |
 | `docs/requisitos/requisitos.md` | RNF-01 e RNF-02 detalhados | Vincular princípios a requisitos | Commit desta entrega |
-| `backend/src/` | Criação de `domain/`, `config/` e `middlewares/` | Aplicar a refatoração decidida | [21737f1](https://github.com/alvaroXisto/Trabalho-Eng-Software---Book-Rats/commit/21737f1), [7de579a](https://github.com/alvaroXisto/Trabalho-Eng-Software---Book-Rats/commit/7de579a) |
-| `backend/test/` | Testes da entidade e do serviço refatorado | Garantir comportamento | [21737f1](https://github.com/alvaroXisto/Trabalho-Eng-Software---Book-Rats/commit/21737f1) |
+| `backend/src/` | Criação de `domain/`, `config/` e `middlewares/` | Aplicar a refatoração decidida | [529880e](https://github.com/alvaroXisto/Trabalho-Eng-Software---Book-Rats/commit/529880e), [855db10](https://github.com/alvaroXisto/Trabalho-Eng-Software---Book-Rats/commit/855db10) |
+| `backend/test/` | Testes da entidade e do serviço refatorado | Garantir comportamento | [529880e](https://github.com/alvaroXisto/Trabalho-Eng-Software---Book-Rats/commit/529880e) |
 
 ## 7. Incremento da aplicação web
 
 - **Funcionalidades ou estruturas criadas:** camada de domínio (`Usuario`, `AppError`/`ErroDeDominio`), tratamento central de erros, configuração por ambiente e service desacoplado de HTTP.
 - **Como executar:** `cd backend && npm test` e `npm run dev`.
 - **Requisitos relacionados:** RNF-01, RNF-02, RF-10.
-- **Evidência:** [`backend/src/domain`](../../backend/src/domain), [`backend/src/middlewares/errorHandler.js`](../../backend/src/middlewares/errorHandler.js), [`backend/src/config/env.js`](../../backend/src/config/env.js), commits `21737f1`/`7de579a` na branch `feature/backend-camadas`.
+- **Evidência:** [`backend/src/domain`](../../backend/src/domain), [`backend/src/middlewares/errorHandler.js`](../../backend/src/middlewares/errorHandler.js), [`backend/src/config/env.js`](../../backend/src/config/env.js), commits `529880e`/`855db10` na branch `feature/backend-camadas`.
 
 ## 8. Rastreabilidade
 
 | Item | Issue/Requisito | Artefato ou código | Commit/Teste/Evidência |
 |---|---|---|---|
 | Decisões de projeto | BR-11 | `docs/projeto/decisoes-de-projeto.md` | ADR-01 a ADR-08 |
-| Refatoração em camadas | BR-12 / RNF-01 | `backend/src/domain`, `services`, `controllers` | `21737f1`, `7de579a` |
+| Refatoração em camadas | BR-12 / RNF-01 | `backend/src/domain`, `services`, `controllers` | `529880e`, `855db10` |
 | Erros padronizados | BR-12 / RNF-02 | `ErroDeDominio.js`, `errorHandler.js` | Testes CT-19 e CT-26 |
 | Configuração por ambiente | RNF-05 | `config/env.js` | `.env.example` |
 
@@ -64,7 +64,7 @@ Organizar internamente a solução aplicando princípios de responsabilidade, mo
 |---|---|---|
 | Álvaro Xisto | BR-11; revisão das decisões e modelos | Commits de documentação |
 | Eduardo Cintra | Revisão do impacto da refatoração no front | PR #12 (HU-01) |
-| Maike Rosa | BR-11, BR-12; refatoração em camadas e erros | `21737f1`, `7de579a` |
+| Maike Rosa | BR-11, BR-12; refatoração em camadas e erros | `529880e`, `855db10` |
 | Reginaldo Fernandes | Revisão dos critérios e rastreabilidade das decisões | Issues #26 e #51 |
 | Alexandre Borges Filho | Revisão da decomposição em módulos | Atividade registrada em reunião |
 

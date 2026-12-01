@@ -204,7 +204,7 @@ O workflow [`.github/workflows/ci.yml`](../../.github/workflows/ci.yml) executa 
 4. **Sem rate limiting:** o endpoint de login não possui proteção contra força bruta.
 5. **Refinamentos de produto:** busca externa (Google Books), upload manual, cronômetro, metas por tempo/páginas/porcentagem, ofensiva e reações por emoji permanecem como evolução.
 6. **Sem deploy público:** execução local documentada; o link da aplicação será incluído se houver publicação até 30/11.
-7. **Slides e vídeo:** slides em `docs/apresentacao/BookRats-slides.pdf` e vídeo de até 10 minutos com documentação e demonstração, conforme `docs/apresentacao/roteiro-video.md` (BR-37 / [#54](https://github.com/alvaroXisto/Trabalho-Eng-Software---Book-Rats/issues/54)).
+7. **Slides e vídeo:** slides em `docs/apresentacao/BookRats-slides.pdf` e vídeo de até 10 minutos com documentação e demonstração, em gravação manual pela equipe (BR-37 / [#54](https://github.com/alvaroXisto/Trabalho-Eng-Software---Book-Rats/issues/54)).
 
 ## 6. Síntese da evolução das oito sprints
 

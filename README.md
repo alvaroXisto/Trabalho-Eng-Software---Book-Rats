@@ -13,7 +13,7 @@ Aplicação web de incentivo à leitura que transforma o hábito de ler em um ac
 | Repositório | https://github.com/alvaroXisto/Trabalho-Eng-Software---Book-Rats |
 | GitHub Project (backlog) | https://github.com/users/alvaroXisto/projects/2/views/1 |
 | Aplicação publicada | Não publicada — execução local documentada na seção 6 |
-| Vídeo final | Até 10 minutos, com documentação e demonstração do sistema — gravação manual da equipe (roteiro em [`roteiro-video.md`](docs/apresentacao/roteiro-video.md)) |
+| Vídeo final | Até 10 minutos, com documentação e demonstração do sistema — gravação manual da equipe |
 | Slides | [`docs/apresentacao/BookRats-slides.pdf`](docs/apresentacao/BookRats-slides.pdf) (roteiro em [`roteiro-apresentacao.md`](docs/apresentacao/roteiro-apresentacao.md)) |
 
 ### Integrantes
@@ -133,7 +133,6 @@ O projeto é um **monorepo** com front-end e back-end separados. A estrutura equ
 | Uso de IA | [docs/uso-de-ia.md](docs/uso-de-ia.md) |
 | Autoavaliação | [rubrica/autoavaliacao-entregas.md](rubrica/autoavaliacao-entregas.md) |
 | Roteiro da apresentação | [docs/apresentacao/roteiro-apresentacao.md](docs/apresentacao/roteiro-apresentacao.md) |
-| Roteiro do vídeo (até 10 min) | [docs/apresentacao/roteiro-video.md](docs/apresentacao/roteiro-video.md) |
 
 ### Sprints
 
@@ -377,7 +376,6 @@ Para cada sprint: link permanente da tag (`https://github.com/alvaroXisto/Trabal
 
 - [x] Slides em PDF em `docs/apresentacao/BookRats-slides.pdf`.
 - [x] Roteiro de demonstração em `docs/apresentacao/roteiro-apresentacao.md`.
-- [x] Roteiro do vídeo em `docs/apresentacao/roteiro-video.md`.
 - [ ] Vídeo de até 10 minutos com documentação e demonstração — gravação manual da equipe (o projeto gera os slides em PDF, não o vídeo).
 - [x] Tag `versao-final` publicada.
 - [ ] Links enviados no UFLA Virtual.
