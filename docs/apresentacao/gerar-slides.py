@@ -362,19 +362,12 @@ def slide_scrum(c, numero):
     fundo(c)
     titulo(c, "Scrum, evolução e limites",
            "8 sprints, backlog rastreável e um MVP demonstrável.")
-    y = 385
+    y = 340
     y = bullet(c, "Sprints 1–8: visão, requisitos, modelagem, refatoração, Repository, integração, testes e consolidação.", MARGEM, y, 820)
-    y = bullet(c, "Complemento final: catálogo, biblioteca, leitura, metas, feed, perfil e 61 testes.", MARGEM, y - 10, 820)
-    y = bullet(c, "GitHub Project com issues BR-01 a BR-37 e tags sprint-01..08 + versao-final.", MARGEM, y - 10, 820)
-    y = bullet(c, "Limitações: memória volátil, sessão sem JWT, catálogo local, sem upload/cronômetro/emojis.", MARGEM, y - 10, 820)
-    y = bullet(c, "Evolução: persistência em banco, autenticação por token, API externa e deploy público.", MARGEM, y - 10, 820)
-
-    c.setFillColor(CHARCOAL)
-    c.roundRect(MARGEM, 90, 848, 110, 12, stroke=0, fill=1)
-    c.setFillColor(SAGE)
-    c.setFont("Helvetica", 12)
-    c.drawString(MARGEM + 18, 156, "Repositório consolidado, documentação, slides, vídeo de até 10 min e tag versao-final.")
-    c.drawString(MARGEM + 18, 130, "Execução local documentada no README (backend + frontend).")
+    y = bullet(c, "Complemento final: catálogo, biblioteca, leitura, metas, feed, perfil e 61 testes.", MARGEM, y - 34, 820)
+    y = bullet(c, "GitHub Project com issues BR-01 a BR-37 e tags sprint-01..08 + versao-final.", MARGEM, y - 34, 820)
+    y = bullet(c, "Limitações: memória volátil, sessão sem JWT, catálogo local, sem upload/cronômetro/emojis.", MARGEM, y - 34, 820)
+    y = bullet(c, "Evolução: persistência em banco, autenticação por token, API externa e deploy público.", MARGEM, y - 34, 820)
     rodape(c, numero)
     c.showPage()
 
