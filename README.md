@@ -13,7 +13,7 @@ Aplicação web de incentivo à leitura que transforma o hábito de ler em um ac
 | Repositório | https://github.com/alvaroXisto/Trabalho-Eng-Software---Book-Rats |
 | GitHub Project (backlog) | https://github.com/users/alvaroXisto/projects/2/views/1 |
 | Aplicação publicada | Não publicada — execução local documentada na seção 6 |
-| Vídeo final | Até 10 minutos, com documentação e demonstração do sistema — gravação manual da equipe |
+| Vídeo final | [Assistir no YouTube](https://youtu.be/FVe3OzwU4Do) — até 10 minutos, com documentação e demonstração do sistema |
 | Slides | [`docs/apresentacao/BookRats-slides.pdf`](docs/apresentacao/BookRats-slides.pdf) |
 
 ### Integrantes
@@ -339,7 +339,7 @@ O grupo utilizou IA como apoio à redação, refatoração e testes, com revisã
 6. **Registro de leitura simplificado:** informa páginas e minutos manualmente, sem cronômetro iniciar/pausar/encerrar.
 7. **Feed com curtidas:** reações por emoji e grupos fechados ainda não foram implementados.
 8. **Sem deploy público:** execução local documentada.
-9. **Slides e vídeo:** slides em PDF e vídeo de até 10 minutos com documentação e demonstração.
+9. **Slides e vídeo:** slides em PDF e [vídeo de até 10 minutos](https://youtu.be/FVe3OzwU4Do) com documentação e demonstração.
 
 ## 12. Publicação, tags e entrega final
 
@@ -377,7 +377,7 @@ Para cada sprint: link permanente da tag (`https://github.com/alvaroXisto/Trabal
 ### 12.4 Entrega final (30/11/2026)
 
 - [x] Slides em PDF em `docs/apresentacao/BookRats-slides.pdf`.
-- [ ] Vídeo de até 10 minutos com documentação e demonstração — gravação manual da equipe (o projeto gera os slides em PDF, não o vídeo).
+- [x] Vídeo de até 10 minutos com documentação e demonstração — [assistir no YouTube](https://youtu.be/FVe3OzwU4Do).
 - [x] Tag `versao-final` publicada.
 - [ ] Links enviados no UFLA Virtual.
 
